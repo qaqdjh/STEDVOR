@@ -6,13 +6,13 @@ Policy decision: 8 October 2026. This page describes the product direction and p
 
 ## Editions / 版本
 
-**Basic stays free long term. Full is planned as a closed-source commercial edition with monthly subscriptions.** Full subscriptions are not open. The official offering must state its price, included features, term, renewal and cancellation rules, device scope, updates and support before payment.
+Free and subscription features share one installer. Free features need no activation. Paid features require online verification. Review [plans, prices and terms](https://stedvor.com/purchase-en.html) before purchase. Third-party fees are separate.
 
-**Basic 长期免费；Full 采用闭源商业许可，计划按月订阅。** Full 尚未开放订阅。正式方案须在付款前说明价格、包含功能、有效期、续费与取消、设备范围、更新和支持安排。
+免费功能和订阅功能使用同一个安装包。免费功能无需激活。付费功能需要有效的在线授权，具体权益、费用和期限见[官网订阅说明](https://stedvor.com/purchase.html)。第三方服务费用另计。
 
-Free pricing and source-code permissions are separate. Basic being free does not grant an open-source licence. The [edition scope](editions.md) and [Basic preview notes](downloads.md) retain their existing limits.
+Free access grants no open-source license. See [editions](editions.md).
 
-免费定价与源码授权分别处理。Basic 免费不意味着授予开源许可；现有[版本范围](editions.md)及[Basic 预览说明](downloads.md)的限制仍适用。
+免费使用不授予开源许可。详见[版本范围](editions.md)。
 
 ## Software scope and funds / 软件定位与资金边界
 
@@ -24,19 +24,19 @@ Fees for paid software editions purchase a licence to use the software. The deve
 
 付费软件版本的费用对应软件使用许可。开发者不接收用户交易本金，也不提供交易资金充值、托管、撮合或结算服务。
 
-Users manage their own exchange accounts, API permissions and operating decisions. For trading connections actually supported by an edition, the software submits orders through exchange APIs configured and authorized by the user. If a supported live connection is used, orders execute in the user's own exchange account; the developer does not handle trading funds. Basic execution is limited to supported Testnet products. See the [edition notes](editions.md) for Full's features and release status.
+Users manage their own exchange accounts, API permissions and operating decisions. For trading connections actually supported by an edition, the software submits orders through exchange APIs configured and authorized by the user. If a supported live connection is used, orders execute in the user's own exchange account; the developer does not handle trading funds.
 
-用户自行管理交易所账户、API 权限和操作决策。对于版本实际支持的交易连接功能，软件通过用户自行配置并授权的交易所 API 提交订单。如使用获支持的实盘连接，订单在用户自己的交易所账户执行，开发者不经手交易资金。Basic 仅提供受支持的 Testnet 执行；Full 的功能与开放状态以[版本说明](editions.md)为准。
+用户自行管理交易所账户、API 权限和操作决策。对于版本实际支持的交易连接功能，软件通过用户自行配置并授权的交易所 API 提交订单。如使用获支持的实盘连接，订单在用户自己的交易所账户执行，开发者不经手交易资金。
 
 ## Public repository and application / 公开仓库与应用
 
-This repository publishes product descriptions, screenshots, feedback materials and free Basic release downloads. It does not publish STEDVOR application source or a Full installer. GitHub-generated source archives contain only this presentation repository.
+This repository publishes product information and links to [application releases](downloads.md). It does not contain the application source.
 
-本仓库公开产品介绍、截图、反馈材料及免费 Basic 发行下载，不发布 STEDVOR 应用源码或 Full 安装包。GitHub 自动生成的源码压缩包仅包含本展示仓库。
+本仓库提供产品介绍及[安装包下载入口](downloads.md)，不公开应用源码。
 
-The repository's [copyright notice](../LICENSE) covers original presentation materials to the extent owned by the rights holder. The covered Basic preview has separate [free application-use terms](basic-preview-terms.md), which are not included in the frozen ZIP. Full commercial terms remain pending. This policy page does not itself grant an application licence.
+The repository's [copyright notice](../LICENSE) covers original presentation materials to the extent owned by the rights holder. The covered Basic preview has separate [free application-use terms](basic-preview-terms.md), which are not included in the frozen ZIP. This policy page does not itself grant an application licence.
 
-仓库[版权声明](../LICENSE)仅覆盖权利人拥有的原创展示材料。所列 Basic 预览版适用单独发布的[免费应用使用条款](basic-preview-terms.md)，该条款尚未内置到冻结 ZIP；Full 正式商业条款仍待公布。本政策页本身不授予应用许可。
+仓库[版权声明](../LICENSE)仅覆盖权利人拥有的原创展示材料。所列 Basic 预览版适用单独发布的[免费应用使用条款](basic-preview-terms.md)，该条款尚未内置到冻结 ZIP。本政策页本身不授予应用许可。
 
 Third-party components keep their own licences and applicable rights. STEDVOR's commercial policy does not override those rights. Redistribution and any source-delivery obligations must be checked for the components actually included in each release; keep the companion third-party notices.
 
