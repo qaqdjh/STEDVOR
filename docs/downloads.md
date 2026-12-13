@@ -1,13 +1,13 @@
 # 下载与校验 / Download and verify
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.4](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.4)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.5](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5)
 
-**STEDVOR 0.1.4 · macOS 26+ · Apple Silicon (arm64)**
+**STEDVOR 0.1.5 · macOS 26+ · Apple Silicon (arm64)**
 
-[官网自动校验](https://stedvor.com/download-full.html#packages) · [Verified website download](https://stedvor.com/download-full-en.html#packages) · [GitHub Assets](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.4) · [安装与登录 / First launch](quick-start.md)
+[官网自动校验](https://stedvor.com/download-full.html#packages) · [Verified website download](https://stedvor.com/download-full-en.html#packages) · [GitHub Assets](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5) · [安装与登录 / First launch](quick-start.md)
 
-- ZIP   `STEDVOR-0.1.4-macos-arm64.zip` (30,421,936 bytes)
-- SHA-256   `ea2b7293d210528e0b436f1abb041023e6218eaf19b050c34b21b73f3831f3e8`
+- ZIP   `STEDVOR-0.1.5-macos-arm64.zip` (30,423,769 bytes)
+- SHA-256   `9f909188fa409401697ed26e20718b665ff7e5145eb5dc7a0b5bc4d336815e41`
 
 官网自动校验后保存。GitHub 请滚动到 Assets，展开列表，选择上面的文件名，保留第三方许可通知。Code → Download ZIP 和 Source code 是仓库资料。
 
