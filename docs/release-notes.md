@@ -1,20 +1,20 @@
 # 发行记录 / Releases
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.5](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.7](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7)
 
-## STEDVOR 0.1.5
+## STEDVOR 0.1.7
 
-[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5) · [安装与登录](quick-start.md) · [校验值](downloads.md)
+[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [安装与登录](quick-start.md) · [校验值](downloads.md)
 
-[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
+[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
 
 Apple Silicon · macOS 26+ · [历史发行 / All releases](https://github.com/qaqdjh/STEDVOR/releases)
 
-### 0.1.5
+### 0.1.7
 
-市场扫描、自选分组和图表共用自选列表。换机导入后，重新打开相关页面即可查看。登录补填动态码时无需重输密码。每次加密上传只需一次双重验证，云端已变更时会提示重新读取。升级前请停止策略、退出应用并保留旧版备份。
+修复了混合自选中同名交易对可能选错或误删的问题。打开 K 线时，选中项与当前交易所、产品和交易对一致。升级前请停止策略、退出应用并备份旧版。
 
-The scanner, watchlist groups and charts now share favorites. Reopen those pages after importing. Enter a fresh authenticator code without retyping your password. An encrypted upload needs one verification and stops if another device updates the snapshot. Stop strategies, quit the app and back up the previous version before upgrading.
+Watchlists now distinguish instruments by exchange, product and trading pair. Opening a chart selects the matching entry. Removing it keeps other products with the same symbol. Stop strategies, quit the app and back up the previous version before upgrading.
 
 ---
 

@@ -6,7 +6,7 @@
 
 <p align="center">A desktop quantitative workstation for market observation, research, Testnet execution and record review.</p>
 
-<p align="center"><strong>STEDVOR 0.1.5</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5">GitHub Releases</a></p>
+<p align="center"><strong>STEDVOR 0.1.7</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7">GitHub Releases</a></p>
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
@@ -38,7 +38,7 @@ Users manage their own exchange accounts, API permissions and operating decision
 
 ## Quick start
 
-1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.5-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5).
+1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.7-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7).
 2. Verify and unpack the ZIP. Drag STEDVOR to Applications. The app is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch guide](https://stedvor.com/download-full-en.html#installation).
 3. Continue with free features or sign in separately in the app with your purchasing account. On a personal Mac, select Remember this device to stay signed in.
 
@@ -139,7 +139,7 @@ Free and subscription features share one installer. Free features need no activa
 
 ## Platform and downloads
 
-[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.5) · [Install and sign in](docs/quick-start.md#english) · [Checksum](docs/downloads.md)
+[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [Install and sign in](docs/quick-start.md#english) · [Checksum](docs/downloads.md)
 
 Choose the named macOS ZIP under Assets. Code → Download ZIP and Source code contain this documentation only.
 
