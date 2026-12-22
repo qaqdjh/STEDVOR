@@ -6,7 +6,7 @@
 
 <p align="center">从观察市场，到研究策略，再到 Testnet 执行与记录核对的桌面量化工作站。</p>
 
-<p align="center"><strong>STEDVOR 0.1.7</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full.html#packages">下载 Mac 版</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7">GitHub Releases</a></p>
+<p align="center"><strong>STEDVOR 0.1.8</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full.html#packages">下载 Mac 版</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8">GitHub Releases</a></p>
 
 <p align="center">
   <a href="README.en.md">English</a> ·
@@ -38,7 +38,7 @@ STEDVOR 是面向自主交易者的行情分析与量化交易工作台，适用
 
 ## 快速开始
 
-1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) 的 Assets 中选择 `STEDVOR-0.1.7-macos-arm64.zip`。
+1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) 的 Assets 中选择 `STEDVOR-0.1.8-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
 3. 打开应用，可选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
 
@@ -139,7 +139,7 @@ STEDVOR 是面向自主交易者的行情分析与量化交易工作台，适用
 
 ## 平台与下载
 
-[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [安装与登录](docs/quick-start.md) · [校验值](docs/downloads.md)
+[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录](docs/quick-start.md) · [校验值](docs/downloads.md)
 
 请选择 Assets 下带有 macos-arm64 的应用安装包。Code → Download ZIP 和 Source code 只包含本仓库的介绍资料。
 

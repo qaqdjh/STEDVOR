@@ -1,8 +1,8 @@
 # 系统要求 / System requirements
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.7](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.8](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8)
 
-**STEDVOR 0.1.7 · Apple Silicon (arm64) · macOS 26+**
+**STEDVOR 0.1.8 · Apple Silicon (arm64) · macOS 26+**
 
 在苹果菜单 → 关于本机查看芯片和系统版本。此安装包不适用于 Intel Mac、Windows 或 Linux。付费授权需要网络连接。
 

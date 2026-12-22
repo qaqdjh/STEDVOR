@@ -1,20 +1,20 @@
 # 发行记录 / Releases
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.7](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.8](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8)
 
-## STEDVOR 0.1.7
+## STEDVOR 0.1.8
 
-[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [安装与登录](quick-start.md) · [校验值](downloads.md)
+[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录](quick-start.md) · [校验值](downloads.md)
 
-[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.7) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
+[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
 
 Apple Silicon · macOS 26+ · [历史发行 / All releases](https://github.com/qaqdjh/STEDVOR/releases)
 
-### 0.1.7
+### 0.1.8
 
-修复了混合自选中同名交易对可能选错或误删的问题。打开 K 线时，选中项与当前交易所、产品和交易对一致。升级前请停止策略、退出应用并备份旧版。
+改进了市场波动率展示、现货借款识别和策略版本核对。OKX 杠杆现货及 Bitget UTA 杠杆现货、币本位交割、新币本位永续暂不开放主网手动或自动开仓、加仓。升级前请停止策略、退出应用并备份旧版。
 
-Watchlists now distinguish instruments by exchange, product and trading pair. Opening a chart selects the matching entry. Removing it keeps other products with the same symbol. Stop strategies, quit the app and back up the previous version before upgrading.
+Improved market volatility display, spot borrowing checks and strategy version checks. Manual and automated position opening and increases remain unavailable on Mainnet for OKX margin spot and Bitget UTA margin spot, coin-margined delivery and new coin-margined perpetuals. Stop strategies, quit the app and back up the previous version before upgrading.
 
 ---
 
