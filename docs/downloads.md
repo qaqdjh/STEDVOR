@@ -6,8 +6,12 @@
 
 [官网自动校验](https://stedvor.com/download-full.html#packages) · [Verified website download](https://stedvor.com/download-full-en.html#packages) · [GitHub Assets](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录 / First launch](quick-start.md)
 
-- ZIP   `STEDVOR-0.1.8-macos-arm64.zip` (30,704,968 bytes)
-- SHA-256   `4b2fd723de7f112aa695e05a4f52995967c25788cca1e50f93335767ebd77137`
+- ZIP   `STEDVOR-0.1.8-macos-arm64.zip` (30,816,338 bytes)
+- SHA-256   `3f8287cc84187eda1d510480384e9364116c34bb287c307da8dc660302b4e3f1`
+
+本次修订版为 3f8287cc84。已安装早期 0.1.8 的用户请手动重新下载并核对 SHA-256。
+
+This is revision 3f8287cc84. If you installed an earlier 0.1.8 build, download this revision manually and verify its SHA-256.
 
 官网自动校验后保存。GitHub 请滚动到 Assets，展开列表，选择上面的文件名，保留第三方许可通知。Code → Download ZIP 和 Source code 是仓库资料。
 

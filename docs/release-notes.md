@@ -4,6 +4,10 @@
 
 ## STEDVOR 0.1.8
 
+本次修订版为 3f8287cc84。已安装早期 0.1.8 的用户请手动重新下载并核对 SHA-256。本次更新支持将因子研究结果转为策略，增加策略表现衰减提醒、组合风险敞口分析和研究档案迁移，并改进了现货交易记录的读取与核对。
+
+This is revision 3f8287cc84. If you installed an earlier 0.1.8 build, download this revision manually and verify its SHA-256. This update adds strategies derived from factor research, performance decay alerts, portfolio exposure analysis and research archive migration. It also improves spot trade history loading and reconciliation.
+
 [官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录](quick-start.md) · [校验值](downloads.md)
 
 [Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
