@@ -1,0 +1,110 @@
+name: Deliver verified STEDVOR 0.1.8
+on:
+  push:
+    branches: [codex/deliver-0.1.8-3f8287cc84]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'qaqdjh/STEDVOR' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify the approved Apple Silicon archive and notices
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://stedvor.com/releases/018-3f8287cc84
+          zip=STEDVOR-0.1.8-macos-arm64.zip
+          for file in "$zip.part1" "$zip.part2" THIRD-PARTY-NOTICES.txt SHA256SUMS.txt; do
+            curl --fail --silent --show-error --max-time 90 --retry 1 "$base/$file" -o "$file"
+          done
+          cat "$zip.part1" "$zip.part2" > "$zip"
+          echo "ee7928b80254d0fa663465531fe2e035fefbf3e52590240110cf55a0a52ffeb4  SHA256SUMS.txt" | sha256sum -c -
+          echo "3f8287cc84187eda1d510480384e9364116c34bb287c307da8dc660302b4e3f1  $zip" | sha256sum -c -
+          sha256sum --strict -c SHA256SUMS.txt
+      - name: Release only the verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > notes.md <<'NOTES'
+          **STEDVOR 0.1.8 · macOS 26+ · Apple Silicon**
+
+          [下载与首次打开 / Install guide](https://stedvor.com/download-full.html#installation) · [English](https://stedvor.com/download-full-en.html#installation)
+
+          本次修订版为 3f8287cc84。已安装早期 0.1.8 的用户请手动重新下载并核对 SHA-256。本次更新支持将因子研究结果转为策略，增加策略表现衰减提醒、组合风险敞口分析和研究档案迁移，并改进了现货交易记录的读取与核对。OKX 杠杆现货及 Bitget UTA 杠杆现货、币本位交割、新币本位永续暂不开放主网手动或自动开仓、加仓。升级前请停止策略、退出应用并备份旧版。
+
+          This is revision 3f8287cc84. If you installed an earlier 0.1.8 build, download this revision manually and verify its SHA-256. This update adds strategies derived from factor research, performance decay alerts, portfolio exposure analysis and research archive migration. It also improves spot trade history loading and reconciliation. Manual and automated position opening and increases remain unavailable on Mainnet for OKX margin spot and Bitget UTA margin spot, coin-margined delivery and new coin-margined perpetuals. Stop strategies, quit the app and back up the previous version before upgrading.
+
+          从 Assets 选择 `STEDVOR-0.1.8-macos-arm64.zip`。此版本采用本地签名，未使用 Apple Developer ID，未经 Apple 公证。请先核对来源和校验值。无需关闭系统安全保护。
+
+          Choose the macOS ZIP under Assets. This build is locally signed and not notarized. Check the download before opening. Stop strategies and back up the previous app before upgrading. Source code archives contain documentation only.
+
+          SHA-256 `3f8287cc84187eda1d510480384e9364116c34bb287c307da8dc660302b4e3f1`
+          NOTES
+          python3 - <<'PY'
+          import json,subprocess as sp,pathlib,hashlib,shutil
+          repo='qaqdjh/STEDVOR'
+          base='repos/'+repo
+          rid=493394802
+          rel=base+'/releases/'+str(rid)
+          tag='v0.1.8'
+          head='bd97d91f2a2bddb99f0f647cb50fe1a988105f14'
+          def api(path,method='GET',**kwargs):
+           args=['gh','api','--method',method,path]
+           for k,v in kwargs.items():args+=['-f',k+'='+v]
+           out=sp.check_output(args,timeout=60)
+           if out:return json.loads(out)
+          def state():
+           d=api(rel)
+           assert d['tag_name']==tag and d['id']==rid and not (d['draft'] or d['prerelease'] or d.get('immutable'))
+           return d
+          def asset(i):return base+'/releases/assets/'+str(i)
+          def change(i,name):
+           x=api(asset(i),'PATCH',name=name)
+           assert x['id']==i and x['name']==name
+          def checks(d):return {a['name']:(a['id'],a['digest']) for a in d['assets']}
+          old={'SHA256SUMS.txt': (923460543, 'sha256:f922d8971ac47b651b5e2ace37ac0ae6994ab4683565e52786ff2642b04b7216'), 'STEDVOR-0.1.8-macos-arm64.zip': (923460540, 'sha256:4b2fd723de7f112aa695e05a4f52995967c25788cca1e50f93335767ebd77137'), 'THIRD-PARTY-NOTICES.txt': (923460542, 'sha256:7375a42605d92bfac74f5f359deea4283226af30ff464e6e7202eb8428c23034')}
+          assert api(base+'/commits/main')['sha']==head and api(base+'/git/ref/tags/'+tag)['object']['sha']==head
+          assert api(base+'/releases/latest')['id']==rid and checks(state())==old
+          suffix='.3f8287cc84'
+          names=['STEDVOR-0.1.8-macos-arm64.zip','SHA256SUMS.txt']
+          staged={}
+          for name in names:
+           temp=name+suffix
+           shutil.copyfile(name,temp)
+           staged[name]='sha256:'+hashlib.sha256(pathlib.Path(temp).read_bytes()).hexdigest()
+          assert staged[names[0]]=='sha256:3f8287cc84187eda1d510480384e9364116c34bb287c307da8dc660302b4e3f1'
+          notes=pathlib.Path('notes.md').read_text()
+          assert staged[names[0]][7:] in notes
+          sp.run(['gh','release','upload',tag,'-R',repo]+[name+suffix for name in names],check=True,timeout=150)
+          uploaded=checks(state())
+          assert len(uploaded)==5 and all(uploaded[k]==v for k,v in old.items())
+          assert all(uploaded[n+suffix][1]==staged[n] for n in names)
+          new={n:uploaded[n+suffix] for n in names}
+          wanted={**old,**new}
+          try:
+           for n in names:
+            change(old[n][0],n+'.previous-4b2fd723de')
+            change(new[n][0],n)
+           assert all(checks(state())[n]==v for n,v in wanted.items())
+           api(rel,'PATCH',body=notes)
+           completed=state()
+           assert staged[names[0]][7:] in completed['body'] and api(base+'/releases/latest')['id']==rid
+          except Exception:
+           current=state()
+           if staged[names[0]][7:] not in current['body']:
+            for n in reversed(names):
+             a=checks(state())
+             if a.get(n)==new[n]:change(new[n][0],n+suffix)
+             if checks(state()).get(n+'.previous-4b2fd723de')==old[n]:change(old[n][0],n)
+           raise
+          for n in names:
+           a=checks(state())
+           assert a[n]==new[n] and a[n+'.previous-4b2fd723de']==old[n]
+           api(asset(old[n][0]),'DELETE')
+          assert checks(state())==wanted
+          print('Verified release',rid,staged[names[0]])
+          PY
