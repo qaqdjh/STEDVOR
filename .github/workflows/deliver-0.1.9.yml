@@ -1,0 +1,64 @@
+name: Deliver verified STEDVOR 0.1.9
+on:
+  push:
+    branches: [codex/deliver-0.1.9-3927b2f8d6]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'qaqdjh/STEDVOR' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - name: Verify the approved Apple Silicon archive and license notices
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://stedvor.com/releases/v0.1.9
+          zip=STEDVOR-0.1.9-macos-arm64.zip
+          for file in "$zip.part1" "$zip.part2" THIRD-PARTY-NOTICES.txt SHA256SUMS.txt; do
+            curl --proto '=https' --fail --silent --show-error --max-time 90 --retry 1 "$base/$file" -o "$file"
+          done
+          cat "$zip.part1" "$zip.part2" > "$zip"
+          echo '8418e8943ca276a7c29c0a06f15739df078f7317254842220ce8653e46d78157  SHA256SUMS.txt' | sha256sum -c -
+          echo "3927b2f8d6f76bb6d00830d2cd5e0a637b8fa0e3fa23fe8141e44516ef5cc747  $zip" | sha256sum -c -
+          sha256sum --strict -c SHA256SUMS.txt
+      - name: Publish the verified archive from a checked draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: qaqdjh/STEDVOR
+          TARGET: 5c25e27c147b170b179cb84f27ddd866d37bd6fa
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$TARGET"
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .tag_name)" = v0.1.8
+          test "$(gh api "repos/$GH_REPO/git/matching-refs/tags/v0.1.9" --jq 'length')" = 0
+          test "$(gh api "repos/$GH_REPO/releases?per_page=100" --jq '[.[] | select(.tag_name=="v0.1.9")] | length')" = 0
+          zip=STEDVOR-0.1.9-macos-arm64.zip
+          cat > notes.md <<'NOTES'
+          **macOS 26+ · Apple Silicon (arm64) · 20261227042828864**
+
+          在下方 Assets 下载 STEDVOR-0.1.9-macos-arm64.zip。因子实验室新增公式说明和成本核对，符合条件的结果可预览策略草稿。保存后需另行启动。工作台显示余额来源和更新时间，未配置 AI 时可直接前往设置。
+
+          升级前停止策略、退出应用并备份旧版。请核对 SHA-256。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。研究及回测结果不保证未来收益。
+
+          Download STEDVOR-0.1.9-macos-arm64.zip under Assets. Factor Lab explains formulas and costs, and lets you preview eligible strategy drafts. Starting a strategy requires a separate action. The dashboard shows balance sources and timestamps. AI setup is easier to find.
+
+          Stop strategies, quit the app and back up the previous version before upgrading. Check the SHA-256 below. This build is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch instructions](https://stedvor.com/download-full-en.html#installation). Backtests do not guarantee future returns.
+
+          SHA-256
+
+          3927b2f8d6f76bb6d00830d2cd5e0a637b8fa0e3fa23fe8141e44516ef5cc747
+          NOTES
+          gh release create v0.1.9 "$zip" SHA256SUMS.txt THIRD-PARTY-NOTICES.txt --repo "$GH_REPO" --target "$TARGET" --title 'STEDVOR 0.1.9 · macOS 26+ · Apple Silicon' --notes-file notes.md --draft
+          gh api "repos/$GH_REPO/releases?per_page=100" --jq '.[] | select(.tag_name=="v0.1.9" and .draft==true)' > draft.json
+          jq -e --arg target "$TARGET" '.target_commitish==$target and (.assets | length)==3 and (.assets | all(.state=="uploaded"))' draft.json
+          for file in "$zip" SHA256SUMS.txt THIRD-PARTY-NOTICES.txt; do
+            expected=$(sha256sum "$file" | cut -d' ' -f1)
+            test "$(jq -r --arg file "$file" '.assets[] | select(.name==$file) | .digest' draft.json)" = "sha256:$expected"
+          done
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$TARGET"
+          id=$(jq -er '.id' draft.json)
+          gh api --method PATCH "repos/$GH_REPO/releases/$id" -F draft=false -f make_latest=true --jq '.html_url'
+          test "$(gh api "repos/$GH_REPO/releases/latest" --jq .id)" = "$id"
