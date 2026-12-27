@@ -1,87 +1,111 @@
-# Screenshot context / 截图说明
+# STEDVOR 0.1.9 · 截图说明 / Screenshot guide
 
-[English overview](../README.en.md) · [中文介绍](../README.md) · [Editions / 版本范围](editions.md)
+[中文首页](../README.md) · [English overview](../README.en.md) · [版本与权益 / Plans](editions.md) · [下载与校验 / Verify the build](downloads.md)
 
-## 0.1.9 · 3927b2f8d6
+构建号 20261227042828864。以下截图使用正式版前端和离线模拟数据。图中包含免费与订阅功能。界面里的报价、收益、持仓和提醒只用于演示操作，不能作为真实交易或历史业绩的证明。
 
-[因子实验室 / Factor Lab](../assets/factor-lab-019.png) · [成本与策略草稿 / Costs and strategy draft](../assets/factor-costs-019.png)
+Build 20261227042828864. These screenshots use the released desktop interface with offline sample data. They include free and subscription features. Prices, performance, positions and alerts are illustrative. No live trading account was used.
 
-这两张图来自公开修订版的桌面界面，在离线隔离环境中分别展示免费和订阅入口。没有运行真实交易或生成回测收益。配置参数仅用来讲解操作。
+## 工作台 / Dashboard
 
-These two images show the public revision’s desktop interface with isolated free and subscription states. They illustrate settings before a run, without live trades or performance results.
+先看账户来源和更新时间，再核对策略状态与风险限额。
 
-## 历史截图 / Earlier builds
+Check the balance source and refresh time alongside strategy status and risk limits.
 
-The five market, strategy and Testnet images are original screenshots supplied for this product presentation. They were copied without resizing, cropping or pixel changes. The backtest and AI images are the existing supplementary screenshots. The repository uses STEDVOR's existing brand assets.
+[![STEDVOR 0.1.9 · Dashboard](../assets/dashboard-019.png)](../assets/dashboard-019.png)
 
-市场、策略与 Testnet 的五张图片为本次提供的原图，复制时未缩放、裁剪或改变像素。回测与 AI 图片为此前已有的补充截图。品牌图沿用 STEDVOR 原标志。
+## 市场扫描 / Market scanner
 
-These historical screenshots illustrate the interface. See [current plans](editions.md).
+把价格变化、成交额和波动并排比较，找到值得细看的品种。
 
-截图来自早期版本，当前权益请查阅[版本范围](editions.md)。
+Compare changes, turnover and volatility before opening a chart.
 
-## Environment labels / 环境标识
+[![STEDVOR 0.1.9 · Market scanner](../assets/market-scanner-019.png)](../assets/market-scanner-019.png)
 
-The five earlier images retain a global Mainnet / manual / real-funds badge. The first three show Mainnet public market data; the strategy image shows configuration; the last image's page labels and submit button explicitly identify Testnet. The global badge does not establish the execution environment of every panel, Mainnet account access, an order or a live trading result.
+## 市场分析 / Market analysis
 
-五张历史截图保留全局 Mainnet / Manual / 真实资金徽标。前三张展示 Mainnet 公开行情，策略图展示配置，最后一张的页内标识与提交按钮明确属于 Testnet。不能由全局徽标推断每个面板的执行环境，更不能据此推断 Mainnet 账户访问、下单或实盘结果。
+用涨跌分布和市场宽度判断单个品种的表现是否普遍。
 
-## Market scanner / 市场扫描
+Use market breadth and rankings to see how widespread a move is.
 
-[![Market scanner](../assets/market-scanner.png)](../assets/market-scanner.png)
+[![STEDVOR 0.1.9 · Market analysis](../assets/market-analysis-019.png)](../assets/market-analysis-019.png)
 
-Public prices, configurable fields, filters, sorting, funding rates, open interest, RSI and mini charts are visible. Source and coverage notes retain missing-data context; a missing field is not zero. Values are market snapshots, rather than account performance or trading signals.
+## 异动监控 / Market monitor
 
-画面展示公开行情、可配置字段、筛选与排序、资金费率、未平仓量、RSI 和迷你 K 线。来源与覆盖说明保留缺失数据上下文，缺失值不等于零。数值是行情快照，不是账户收益或交易信号。
+查看哪些品种触发了涨跌或振幅条件。命中条件不会下单。
 
-## Market analysis / 市场分析
+See which markets met the change or range threshold. A match does not place an order.
 
-[![Market analysis](../assets/market-analysis.png)](../assets/market-analysis.png)
+[![STEDVOR 0.1.9 · Market monitor](../assets/anomaly-monitor-019.png)](../assets/anomaly-monitor-019.png)
 
-The source is explicitly Mainnet public market data. Breadth, change rankings, volatility, funding and derivatives coverage summarize an observed universe. Descriptions such as “weak” are rule-based observations, rather than trading instructions or measured forecast accuracy.
+## 因子实验室 / Factor Lab
 
-页面明确使用 Mainnet 公开行情，以市场宽度、涨跌排名、波动、资金费率与衍生品覆盖描述观察集合。“偏弱”等描述是规则化观察，不是交易指令或已测得的预测准确率。
+免费功能。先读反转公式，再选择用于检验的时间段。
 
-## Market monitor / 异动监控
+Free features. Inspect the reversal formula and set aside a period for validation.
 
-[![Market monitor](../assets/anomaly-monitor.png)](../assets/anomaly-monitor.png)
+[![STEDVOR 0.1.9 · Factor Lab](../assets/factor-lab-019.png)](../assets/factor-lab-019.png)
 
-The page organizes public markets by change and volatility conditions and exposes trigger reasons and mini charts. A matched candidate does not prove that a bot was started or an order submitted.
+## 回测成本与草稿入口 / Costs and strategy draft
 
-页面按涨跌与波动条件组织公开行情候选，展示触发原因与迷你 K 线。候选命中不证明机器人已启动或订单已提交。
+订阅界面。先核对交易成本，图中尚未完成回测，生成按钮不可用。
 
-## Strategy library / 策略库
+Subscription view. The draft action stays disabled until an eligible backtest is available.
 
-[![Strategy library](../assets/strategy-library.png)](../assets/strategy-library.png)
+[![STEDVOR 0.1.9 · Costs and strategy draft](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
-Acceptance and Demo strategy names, EMA parameters, leverage, position-size settings, stops and targets are visible. These are configuration inputs, rather than account positions, returns or recommended settings. Version and run-library badges show configuration association, rather than bot-running evidence.
+## 策略库 / Strategy library
 
-画面保留验收与 Demo 策略名称、EMA 参数、杠杆、仓位设置、止损和止盈。这些是配置输入，不是账户持仓、收益或推荐设置。版本与运行库徽标说明配置关联，不证明机器人运行。
+对照方向、杠杆和版本。上架与启动是两个独立操作。
 
-## Testnet workspace / Testnet 工作区
+Compare direction, leverage and versions. Listing and starting a strategy are separate actions.
 
-[![Testnet workspace](../assets/testnet-workspace.png)](../assets/testnet-workspace.png)
+[![STEDVOR 0.1.9 · Strategy library](../assets/strategy-library-019.png)](../assets/strategy-library-019.png)
 
-The page shows a Testnet BTCUSDT perpetual chart, volume and RSI, public order-book levels, record tabs and a manual order form. The positions table has no entries, and the screenshot shows no filled order. The submit button explicitly says Testnet; the global Mainnet badge does not change that page context.
+## 回测配置 / Backtest setup
 
-页面展示 Testnet BTCUSDT 永续图表、成交量与 RSI、市场订单簿档位、记录页签和人工订单表单。持仓表没有条目，图中没有成交订单。提交按钮明确写 Testnet，全局 Mainnet 徽标不能改变这一页内语义。
+图中回测尚未运行。初始资金是模拟参数。
 
-## Backtest setup / 回测配置
+The backtest has not run. Starting capital is a simulation input.
 
-[![Backtest setup](../assets/backtest-workspace.png)](../assets/backtest-workspace.png)
+[![STEDVOR 0.1.9 · Backtest setup](../assets/backtest-workspace-019.png)](../assets/backtest-workspace-019.png)
 
-This existing image shows a setup that has not been run. The 10,000 starting capital is a research input, rather than an account balance or profit.
+## Testnet 交易工作区 / Testnet workspace
 
-这张已有图展示尚未运行的配置。10,000 初始资金是研究输入，不是账户余额或盈利。
+对照 BTCUSDT 图表和持仓列表。图中持仓为模拟数据。
 
-## AI workspace / AI 工作区
+Review the BTCUSDT chart and example positions in the Testnet workspace.
 
-[![AI workspace](../assets/ai-workspace.png)](../assets/ai-workspace.png)
+[![STEDVOR 0.1.9 · Testnet workspace](../assets/testnet-workspace-019.png)](../assets/testnet-workspace-019.png)
 
-This existing image shows the AI entry and configuration interface. It has no generated answer, forecast or measured prediction accuracy. The selected provider may require your own key and quota.
+## 组合风险 / Portfolio risk
 
-这张已有图展示 AI 入口与配置，没有生成回答、预测结果或已测得的预测准确率。所选提供方可能要求自备 Key 与额度。
+在同一 Testnet 环境合并三家交易所的 U 本位永续敞口，分别查看多仓和空仓。
 
-Historical results and AI estimates do not establish future returns. A research result does not automatically authorize trading or start a bot.
+Compare long and short exposure across three venues for USDT perpetuals in the same Testnet environment.
 
-历史结果与 AI 估计不证明未来收益；研究结果不会自动授权交易或启动机器人。
+[![STEDVOR 0.1.9 · Portfolio risk](../assets/portfolio-risk-019.png)](../assets/portfolio-risk-019.png)
+
+## 策略衰减提醒 / Performance alerts
+
+同一版本最近 15 笔已核对结算分三组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
+
+The latest 15 verified settlements of one version form three groups. Falling average net returns ending below zero trigger an alert without changing positions.
+
+[![STEDVOR 0.1.9 · Performance alerts](../assets/strategy-decay-019.png)](../assets/strategy-decay-019.png)
+
+## 降仓对照与后续复验 / Position sizing and forward checks
+
+对符合条件的亏损成交，单独保留相对降仓 20% 的对照版本，跟踪后续样本。原策略不变。
+
+For eligible losing trades, compare a separate version with 20% less exposure on new data. The original stays unchanged.
+
+[![STEDVOR 0.1.9 · Position sizing and forward checks](../assets/strategy-improvement-019.png)](../assets/strategy-improvement-019.png)
+
+## AI 配置入口 / AI setup
+
+未配置模型时可从这里进入设置。图中未调用模型。
+
+Open provider settings from the AI workspace. No model was queried.
+
+[![STEDVOR 0.1.9 · AI setup](../assets/ai-workspace-019.png)](../assets/ai-workspace-019.png)

@@ -12,6 +12,10 @@ Take a market idea into Factor Lab, check the formula and sample requirements, t
 
 Version 0.1.9 has build number 20261227042828864. Stop strategies, quit the app and back up the previous version before upgrading.
 
+**0.1.9 交易限制**　OKX 杠杆现货，以及 Bitget UTA 的杠杆现货、币本位交割和新币本位永续，暂不支持主网手动或自动开仓、加仓。其他产品仍受账户模式、地区、交易所权限和风控限制。[查看交易条件](https://stedvor.com/security.html#q4)
+
+**Trading limits in 0.1.9**　Manual and automated Mainnet opening and position increases are unavailable for OKX margin spot and Bitget UTA margin spot, coin-margined delivery and new coin-margined perpetuals. Account mode, region, permissions and risk checks still apply to other products. [Check trading requirements](https://stedvor.com/security-en.html#q4)
+
 [下载与校验 / Download and verify](downloads.md)
 
 ## STEDVOR 0.1.8

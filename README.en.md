@@ -67,35 +67,37 @@ Users manage their own exchange accounts, API permissions and operating decision
 
 ## Features and screenshots
 
+> STEDVOR 0.1.9 · Offline examples with synthetic data. The screens include subscription features. No live accounts or trading results are shown.
+
+### Dashboard · Where did this balance come from?
+
+Check the balance source and refresh time alongside strategy status and risk limits.
+
+[![STEDVOR 0.1.9 · Dashboard](assets/dashboard-019.png)](assets/dashboard-019.png)
+
 ### Market scanner: compare candidates in one list
 
 Inspect prices, 24-hour changes, turnover, intraday volatility, funding rates, open interest and RSI where available. Configure fields, filters and sorting, save presets, view mini candlestick charts and open a candidate's chart.
 
 Source, freshness and coverage information remain visible. Missing fields are not treated as zero. Enhanced sources such as CoinGecko depend on your configuration; basic scanning does not require registering with those providers first.
 
-[![STEDVOR market scanner](assets/market-scanner.png)](assets/market-scanner.png)
-
-*An actual development-build interface. Click any screenshot to open the original. Prices and indicators are public market snapshots captured at that time.*
-
-> Screenshots illustrate earlier builds. They do not establish plan entitlements, access to a live account or trading results.
-
-Here, Mainnet can identify public market data without establishing access to a real-money account.
+[![STEDVOR 0.1.9 · Market scanner](assets/market-scanner-019.png)](assets/market-scanner-019.png)
 
 ### Market analysis: understand the wider market
 
 Organize a universe by exchange, product, turnover range and filters. Compare market breadth, change rankings, average volatility, funding rates and derivatives coverage to place an individual market in context.
 
-[![STEDVOR market analysis](assets/market-analysis.png)](assets/market-analysis.png)
+[![STEDVOR 0.1.9 · Market analysis](assets/market-analysis-019.png)](assets/market-analysis-019.png)
 
-*The page explicitly uses Mainnet public market data. Environment descriptions such as “weak” are rule-based observations, rather than trading instructions or measured prediction accuracy.*
+*Use market breadth and rankings to see how widespread a move is.*
 
 ### Market monitor: inspect why a candidate matched
 
 Set change and intraday-volatility conditions and organize matching markets into an observation list. Each row retains trigger conditions, available indicators and a mini chart, so the reason for inclusion stays visible.
 
-[![STEDVOR market monitor](assets/anomaly-monitor.png)](assets/anomaly-monitor.png)
+[![STEDVOR 0.1.9 · Market monitor](assets/anomaly-monitor-019.png)](assets/anomaly-monitor-019.png)
 
-*The screenshot shows candidate groups, conditions and public market data. A match is for observation; it does not establish that a bot started or an order was generated.*
+*See which markets met the change or range threshold. A match does not place an order.*
 
 ### Factor lab: investigate a historical hypothesis
 
@@ -107,9 +109,9 @@ After an eligible return backtest, users with access can generate a separate, un
 
 The research workflow brings together configurations, versions, archiving and backtest entry points. Saved setups support testing a specified version and examining historical returns, drawdown and costs. Parameter optimization operates within supported templates and input conditions.
 
-[![STEDVOR strategy library](assets/strategy-library.png)](assets/strategy-library.png)
+[![STEDVOR 0.1.9 · Strategy library](assets/strategy-library-019.png)](assets/strategy-library-019.png)
 
-*These are acceptance and Demo configurations. Position size, leverage, stop-loss and take-profit numbers are inputs, rather than actual positions, returns or recommended settings. Run-library and Testnet version badges do not prove that a bot is running.*
+*Compare direction, leverage and versions. Listing and starting a strategy are separate actions.*
 
 Current one-click strategy backtesting targets supported USDT-margined perpetual workflows. Optimization has template and input restrictions; support is not claimed for arbitrary markets or strategies.
 
@@ -117,26 +119,55 @@ Current one-click strategy backtesting targets supported USDT-margined perpetual
 
 Inspect a product's chart, indicators, market order book, positions and order records in the Testnet workspace. Manual orders require checking inputs and environment. Bots require explicit configuration, enablement and start; trade management retains cancellation, settlement, reconciliation and recovery workflows.
 
-[![STEDVOR Testnet workspace](assets/testnet-workspace.png)](assets/testnet-workspace.png)
+[![STEDVOR 0.1.9 · Testnet workspace](assets/testnet-workspace-019.png)](assets/testnet-workspace-019.png)
 
-*The page labels, records area and submit button identify Testnet. The positions table is empty and no fill is shown. The global header still displays Mainnet; that header must not be used to interpret this page as a Mainnet order or live trading result.*
+*Review the BTCUSDT chart and example positions in the Testnet workspace.*
 
 Check the exchange, product and Testnet account before starting a simulation.
+
+### After a run · Check exposure and compare versions
+
+<details>
+<summary>Portfolio risk</summary>
+
+Compare long and short exposure across three venues for USDT perpetuals in the same Testnet environment.
+
+[![STEDVOR 0.1.9 · Portfolio risk](assets/portfolio-risk-019.png)](assets/portfolio-risk-019.png)
+
+</details>
+
+<details>
+<summary>Performance alerts</summary>
+
+The latest 15 verified settlements of one version form three groups. Falling average net returns ending below zero trigger an alert without changing positions.
+
+[![STEDVOR 0.1.9 · Performance alerts](assets/strategy-decay-019.png)](assets/strategy-decay-019.png)
+
+</details>
+
+<details>
+<summary>Position sizing and forward checks</summary>
+
+For eligible losing trades, compare a separate version with 20% less exposure on new data. The original stays unchanged.
+
+[![STEDVOR 0.1.9 · Position sizing and forward checks](assets/strategy-improvement-019.png)](assets/strategy-improvement-019.png)
+
+</details>
 
 ### Backtesting and AI: support research and interpretation
 
 Strategy backtests help examine historical performance, drawdown and costs. AI supports general questions and research assistance using your configured provider, model, key and quota. Historical tests and AI outputs need further evaluation; they do not guarantee future returns or prediction accuracy.
 
 <details>
-<summary>View the existing backtest and AI interfaces</summary>
+<summary>Backtest setup and AI provider settings</summary>
 
-[![STEDVOR backtest setup](assets/backtest-workspace.png)](assets/backtest-workspace.png)
+[![STEDVOR 0.1.9 · Backtest setup](assets/backtest-workspace-019.png)](assets/backtest-workspace-019.png)
 
-*This existing image shows a setup that has not been run. The 10,000 starting capital is a research input, rather than an account balance or profit.*
+*The backtest has not run. Starting capital is a simulation input.*
 
-[![STEDVOR AI workspace](assets/ai-workspace.png)](assets/ai-workspace.png)
+[![STEDVOR 0.1.9 · AI setup](assets/ai-workspace-019.png)](assets/ai-workspace-019.png)
 
-*This existing image shows the AI entry and configuration interface, with no generated answer, forecast or measured accuracy. Third-party quotas and fees are separate.*
+*Open provider settings from the AI workspace. No model was queried.*
 
 </details>
 
@@ -178,7 +209,7 @@ Describe the page, steps and expected outcome. Do not attach keys, account ident
 
 ### Can I trade with the parameters in these images?
 
-They illustrate the interface; some are explicitly acceptance or Demo setups. They are not recommended settings. Historical performance and model estimates do not establish future returns.
+The settings illustrate the workflow. They are not trading recommendations. Historical performance and model estimates cannot guarantee future returns.
 
 ### Does viewing Mainnet prices enable live trading?
 

@@ -67,35 +67,37 @@ STEDVOR 是面向自主交易者的行情分析与量化交易工作台，适用
 
 ## 功能与截图
 
+> STEDVOR 0.1.9 · 以下界面使用离线模拟数据，含订阅功能。图中余额、持仓和盈亏均为示例。
+
+### 工作台 · 这笔余额来自哪里？
+
+先看账户来源和更新时间，再核对策略状态与风险限额。
+
+[![STEDVOR 0.1.9 · 工作台](assets/dashboard-019.png)](assets/dashboard-019.png)
+
 ### 市场扫描：把候选品种放在同一张表里
 
 集中查看最新价、24h 涨跌、成交额、日内波动、资金费率、未平仓量和 RSI 等行情字段。你可以调整显示字段、筛选和排序，保存预设，通过迷你 K 线查看走势，再进入对应品种的图表。
 
 列表保留来源、更新时间与覆盖说明。缺失字段不会当作零值；CoinGecko 等增强来源按实际配置提供数据，基础扫描不要求先注册这些提供方。
 
-[![STEDVOR 市场扫描界面](assets/market-scanner.png)](assets/market-scanner.png)
-
-*实际开发版本的市场扫描界面。点击截图可查看原图。价格与指标是截图时的公开行情快照。*
-
-> 截图来自早期版本，仅作界面示例。请以当前版本和账号权益为准。看到 Mainnet 行情不代表已授权实盘交易。
-
-Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资金账户。
+[![STEDVOR 0.1.9 · 市场扫描](assets/market-scanner-019.png)](assets/market-scanner-019.png)
 
 ### 市场分析：从单个品种转向整体市场
 
 按交易所、市场类型、成交额范围与筛选条件组织观察集合，查看市场宽度、涨跌幅排名、平均波动、资金费率与衍生品数据覆盖。这样可以把一个品种的变化放回它所处的市场环境中。
 
-[![STEDVOR 市场分析界面](assets/market-analysis.png)](assets/market-analysis.png)
+[![STEDVOR 0.1.9 · 市场分析](assets/market-analysis-019.png)](assets/market-analysis-019.png)
 
-*页面明确使用 Mainnet 公开行情。图中的“偏弱”等环境判断是规则化观察，不是交易指令，也不表示经过验证的预测准确率。*
+*用涨跌分布和市场宽度判断单个品种的表现是否普遍。*
 
 ### 异动监控：知道候选为什么出现在列表中
 
 设置涨跌幅与日内波动条件，把符合条件的品种组织为观察列表。每一行保留触发条件、行情指标与迷你走势，便于继续查看，而不是只给出一个无法解释的排名。
 
-[![STEDVOR 异动监控界面](assets/anomaly-monitor.png)](assets/anomaly-monitor.png)
+[![STEDVOR 0.1.9 · 异动监控](assets/anomaly-monitor-019.png)](assets/anomaly-monitor-019.png)
 
-*截图显示候选梯队、触发条件和公开行情。条件命中用于市场观察，不会因截图中的命中状态自动启动机器人或产生订单。*
+*查看哪些品种触发了涨跌或振幅条件。命中条件不会下单。*
 
 ### 因子实验室：检查研究想法是否有历史依据
 
@@ -107,9 +109,9 @@ Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资
 
 策略研究流程将策略配置、版本、归档恢复与回测入口放在一起。保存方案后，可以对指定版本进行回测，再查看历史收益、回撤和交易成本；参数优化按受支持的模板与条件运行。
 
-[![STEDVOR 策略库界面](assets/strategy-library.png)](assets/strategy-library.png)
+[![STEDVOR 0.1.9 · 策略库](assets/strategy-library-019.png)](assets/strategy-library-019.png)
 
-*图中是验收与 Demo 策略，展示配置和版本状态。仓位、杠杆、止盈止损是输入参数，不是实际持仓、收益或推荐设置；运行库与 Testnet 版本徽标也不证明机器人已启动。*
+*对照方向、杠杆和版本。上架与启动是两个独立操作。*
 
 当前一键策略回测面向受支持的 U 本位永续流程；参数优化有模板与输入条件限制，不承诺适用于任意市场或任意策略。
 
@@ -117,26 +119,55 @@ Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资
 
 在 Testnet 工作区查看品种图表、指标、市场订单簿、持仓与订单记录，填写人工订单并检查执行环境。机器人需要明确配置、启用和启动；交易管理保留撤单、记录核对、结算与异常恢复等必要流程。
 
-[![STEDVOR Testnet 工作区](assets/testnet-workspace.png)](assets/testnet-workspace.png)
+[![STEDVOR 0.1.9 · Testnet 交易工作区](assets/testnet-workspace-019.png)](assets/testnet-workspace-019.png)
 
-*这张图的页内标识、交易记录区域与提交按钮明确属于 Testnet，持仓表为空，没有展示成交。全局顶栏仍显示 Mainnet 状态，不能据此把页内功能解释为 Mainnet 下单或实盘结果。*
+*对照 BTCUSDT 图表和持仓列表。图中持仓为模拟数据。*
 
 使用模拟交易前，请核对交易所、产品与 Testnet 账号。
+
+### 策略运行后 · 看敞口、查衰减、对照新版本
+
+<details>
+<summary>组合风险</summary>
+
+在同一 Testnet 环境合并三家交易所的 U 本位永续敞口，分别查看多仓和空仓。
+
+[![STEDVOR 0.1.9 · 组合风险](assets/portfolio-risk-019.png)](assets/portfolio-risk-019.png)
+
+</details>
+
+<details>
+<summary>策略衰减提醒</summary>
+
+同一版本最近 15 笔已核对结算分三组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
+
+[![STEDVOR 0.1.9 · 策略衰减提醒](assets/strategy-decay-019.png)](assets/strategy-decay-019.png)
+
+</details>
+
+<details>
+<summary>降仓对照与后续复验</summary>
+
+对符合条件的亏损成交，单独保留相对降仓 20% 的对照版本，跟踪后续样本。原策略不变。
+
+[![STEDVOR 0.1.9 · 降仓对照与后续复验](assets/strategy-improvement-019.png)](assets/strategy-improvement-019.png)
+
+</details>
 
 ### 回测与 AI：辅助研究和解释
 
 策略回测帮助检查历史表现、回撤与成本；AI 可用于普通问答和研究辅助，按所选提供方配置用户自己的 Key 与额度。AI 输出与历史回测需要继续检验，不能当作未来收益或预测准确率的保证。
 
 <details>
-<summary>查看已有回测与 AI 界面</summary>
+<summary>查看回测配置与 AI 提供方设置</summary>
 
-[![STEDVOR 回测配置界面](assets/backtest-workspace.png)](assets/backtest-workspace.png)
+[![STEDVOR 0.1.9 · 回测配置](assets/backtest-workspace-019.png)](assets/backtest-workspace-019.png)
 
-*这张已有截图展示尚未运行的回测配置。10,000 初始资金是研究参数，不是账户余额或盈利。*
+*图中回测尚未运行。初始资金是模拟参数。*
 
-[![STEDVOR AI 工作区](assets/ai-workspace.png)](assets/ai-workspace.png)
+[![STEDVOR 0.1.9 · AI 配置入口](assets/ai-workspace-019.png)](assets/ai-workspace-019.png)
 
-*这张已有截图展示 AI 入口与配置，没有生成回答或预测结果，也没有测得的预测准确率。第三方提供方的额度与费用另计。*
+*未配置模型时可从这里进入设置。图中未调用模型。*
 
 </details>
 
@@ -178,7 +209,7 @@ Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资
 
 ### 能直接用这些截图里的参数交易吗？
 
-截图中的参数仅用于展示界面，部分策略明确是验收或 Demo。它们不构成推荐设置；历史表现与模型估计也不证明未来收益。
+截图参数只用于演示操作，不能直接作为交易建议。历史表现和模型估计都不能保证未来收益。
 
 ### 看到 Mainnet 行情就能实盘交易吗？
 
