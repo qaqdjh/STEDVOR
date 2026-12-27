@@ -84,7 +84,7 @@ Continue with free features. These offline screenshots show the 0.1.9 interface.
 
 **1. Start with a question**
 
-Open Research → Factor Lab and choose Reversal. A factor is a rule for ranking markets. Here, a bigger drop in the last five hours gives a market a higher score. Do higher scores precede stronger returns?
+Open Research → Factor Lab and choose Reversion (反转), the five-hour rule -RET_TIME("5h"). The screenshots use Chinese labels. A factor is a rule for ranking markets. Here, a bigger drop in the last five hours gives a market a higher score. Do higher scores precede stronger returns?
 
 **2. Check a separate period**
 
@@ -94,11 +94,11 @@ Choose public Binance Testnet data and the BTC, ETH and SOL benchmark. Set 15-mi
 
 **3. Include execution costs**
 
-Configure a return backtest for the current formula. Check the pair, direction, fees, slippage and funding, then start the full return backtest. Compare results before and after costs and check maximum drawdown. The single-pair test answers a different question from the cross-market ranking.
+Configure a return backtest for the current formula (配置当前公式收益回测). Check the pair, direction, fees, slippage and funding, then start the full return backtest (启动完整交易收益回测). Compare results before and after costs and check maximum drawdown. The single-pair test answers a different question from the cross-market ranking.
 
 **4. Decide whether to save a draft**
 
-With eligible trial or subscription access, use Generate automated strategy on a qualifying backtest. Check the formula, thresholds and risk settings. Confirm to save a draft. Sign in with the same account, open the version in the Strategy Library and add it to the run library. In Run strategy, select Testnet and Scan only. Check the version, pair and interval. Scanning only produces signals. Automated trading requires separate listing, authorization and risk checks.
+With eligible trial or subscription access, select Generate automated strategy (生成自动交易策略) on a qualifying backtest. Check the formula, thresholds and risk settings. Confirm to save a draft. Sign in with the same account, open the version in the Strategy Library and add it to the run library (加入运行库). In Run strategy (运行策略), select Testnet and Scan only (仅扫描). Check the version, pair and interval. Scanning only produces signals. Automated trading requires separate listing, authorization and risk checks.
 
 [![Decide whether to save a draft](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
