@@ -1,18 +1,31 @@
 # 发行记录 / Releases
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.8](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.9](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9)
+
+## STEDVOR 0.1.9
+
+从市场扫描带入因子实验，先读公式和样本条件，再核对扣费后的结果。符合条件时可以预览策略草稿，确认保存后仍需单独启用。工作台精简了行情提示，余额显示来源和更新时间。未配置 AI 时可直接找到设置入口。
+
+Take a market idea into Factor Lab, check the formula and sample requirements, then compare results after costs. Preview eligible strategy drafts before saving. Starting a strategy requires a separate action. The dashboard shows balance sources and update times, and AI setup is easier to find.
+
+本版为 0.1.9，应用内构建号为 20261227042828864。更新前请先停止策略、退出应用并备份旧版。
+
+Version 0.1.9 has build number 20261227042828864. Stop strategies, quit the app and back up the previous version before upgrading.
+
+[下载与校验 / Download and verify](downloads.md)
 
 ## STEDVOR 0.1.8
 
 [两份历史 ZIP 的区别 / How to verify the two 0.1.8 ZIPs](downloads.md#核对旧版--earlier-downloads)
 
-本次修订版为 3f8287cc84。已安装早期 0.1.8 的用户请手动重新下载并核对 SHA-256。本次更新支持将因子研究结果转为策略，增加策略表现衰减提醒、组合风险敞口分析和研究档案迁移，并改进了现货交易记录的读取与核对。
 
-This is revision 3f8287cc84. If you installed an earlier 0.1.8 build, download this revision manually and verify its SHA-256. This update adds strategies derived from factor research, performance decay alerts, portfolio exposure analysis and research archive migration. It also improves spot trade history loading and reconciliation.
+0.1.8 修订版为 3f8287cc84。本次更新支持将因子研究结果转为策略，增加策略表现衰减提醒、组合风险敞口分析和研究档案迁移，并改进了现货交易记录的读取与核对。
 
-[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录](quick-start.md) · [校验值](downloads.md)
+Revision 3f8287cc84. This update adds strategies derived from factor research, performance decay alerts, portfolio exposure analysis and research archive migration. It also improves spot trade history loading and reconciliation.
 
-[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
+[GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [安装与登录](quick-start.md) · [校验值](downloads.md)
+
+[GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8) · [Install and sign in](quick-start.md#english) · [Checksum](downloads.md)
 
 Apple Silicon · macOS 26+ · [历史发行 / All releases](https://github.com/qaqdjh/STEDVOR/releases)
 

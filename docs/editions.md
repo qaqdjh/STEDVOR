@@ -1,12 +1,12 @@
 # 版本与权益 / Editions
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.8](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.9](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9)
 
 [English](#english)
 
 ## 免费功能和订阅权益
 
-0.1.8 修订版 3f8287cc84 只需下载安装一次。首次打开可选择「继续使用免费功能」。
+0.1.9 修订版 3927b2f8d6 只需下载安装一次。首次打开可选择「继续使用免费功能」。
 
 | 任务 | 长期免费 | 订阅可用 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 
 ## English
 
-One installer covers both free and subscription access in 0.1.8 revision 3f8287cc84. Choose free features at first launch.
+One installer covers both free and subscription access in 0.1.9 revision 3927b2f8d6. Choose free features at first launch.
 
 | Task | Free | With subscription |
 | --- | --- | --- |
