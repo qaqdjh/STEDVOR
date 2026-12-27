@@ -24,3 +24,12 @@ If Safari unpacked the ZIP, retrieve it from Trash or use the website download. 
 ---
 
 [历史资料，仅适用旧版 / Previous preview only](https://github.com/qaqdjh/STEDVOR/blob/10626ec6255af10009d5be19fb73be523c1df357/docs/downloads.md)
+
+### 核对旧版 / Earlier downloads
+
+0.1.8 的标签文档记录的是首发文件（30,704,968 字节）。同版后续修订的发行附件已更换，请按实际下载文件区分。上方下载链接提供修订版。校验不符时请停止安装。
+
+The 0.1.8 tag documents the original ZIP. A revised ZIP was later attached to that release. Match the exact file below or use the revised version above. Stop if the checksum differs.
+
+- 0.1.8 首发 / Original · 30,704,968 bytes · `4b2fd723de7f112aa695e05a4f52995967c25788cca1e50f93335767ebd77137`
+- 0.1.8 修订 / Revised · 30,816,338 bytes · `3f8287cc84187eda1d510480384e9364116c34bb287c307da8dc660302b4e3f1`

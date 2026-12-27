@@ -11,7 +11,7 @@
 <p align="center">
   <a href="README.md">简体中文</a> ·
   <a href="https://stedvor.com/en.html">Website</a> ·
-  <a href="docs/quick-start.md">Quick start</a> ·
+  <a href="docs/quick-start.md#english">Quick start</a> ·
   <a href="#features-and-screenshots">Features and screenshots</a> ·
   <a href="#editions">Editions</a> ·
   <a href="#platform-and-downloads">Platform and downloads</a> ·
