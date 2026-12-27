@@ -22,9 +22,11 @@
 
 用免费功能就能完成第一次实验，无需绑定交易所。可以先看[图解教程](docs/quick-start.md#第一次因子实验)，或了解[免费与订阅的区别](docs/editions.md)和[安全与透明](https://stedvor.com/security.html)。
 
-[![STEDVOR 0.1.8 因子实验室](assets/factor-lab-018.png)](assets/factor-lab-018.png)
+[看 24 秒操作演示](https://stedvor.com/tour.html#demo) · 方向猜对了，涨幅够付手续费和滑点吗？看看如何在回测前检查这两项成本。
 
-*0.1.8 修订版 3f8287cc84 · 免费界面离线示例，实验尚未运行。*
+[![STEDVOR 0.1.9 因子实验室](assets/factor-lab-019.png)](assets/factor-lab-019.png)
+
+*0.1.9 · 免费界面离线示例，实验尚未运行。*
 
 ## 从验证想法到复盘策略
 
@@ -164,7 +166,7 @@ Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资
 
 ## 产品反馈
 
-欢迎通过本仓库的 **Issues** 讨论希望完成的任务、需要改进的流程，以及截图中不清楚的部分。可使用 [产品反馈模板](.github/ISSUE_TEMPLATE/product_feedback.md)，并参考 [反馈说明](docs/feedback.md)。
+欢迎通过本仓库的 **Issues** 讨论希望完成的任务、需要改进的流程，以及截图中不清楚的部分。可使用 [产品反馈模板](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md)，并参考 [反馈说明](docs/feedback.md)。
 
 官方联系邮箱：[stedvor.support@gmail.com](mailto:stedvor.support@gmail.com)。 微信号：`stedvor`。
 

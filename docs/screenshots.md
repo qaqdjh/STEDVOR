@@ -2,9 +2,9 @@
 
 [English overview](../README.en.md) · [中文介绍](../README.md) · [Editions / 版本范围](editions.md)
 
-## 0.1.8 · 3f8287cc84
+## 0.1.9 · 3927b2f8d6
 
-[因子实验室 / Factor Lab](../assets/factor-lab-018.png) · [成本与策略草稿 / Costs and strategy draft](../assets/factor-costs-018.png)
+[因子实验室 / Factor Lab](../assets/factor-lab-019.png) · [成本与策略草稿 / Costs and strategy draft](../assets/factor-costs-019.png)
 
 这两张图来自公开修订版的桌面界面，在离线隔离环境中分别展示免费和订阅入口。没有运行真实交易或生成回测收益。配置参数仅用来讲解操作。
 

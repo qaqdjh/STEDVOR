@@ -6,7 +6,9 @@
 
 1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
-3. 打开应用，可选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
+3. 打开应用，可[看 24 秒操作演示](https://stedvor.com/tour.html#demo)
+
+选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
 
 ### 首次打开
 
@@ -24,7 +26,9 @@
 
 ### 第一次因子实验
 
-选择「继续使用免费功能」。下图来自 0.1.8 的离线演示。实际实验需要可用的公开行情，不需要绑定交易所。
+[看 24 秒操作演示](https://stedvor.com/tour.html#demo)
+
+选择「继续使用免费功能」。下图来自 0.1.9 的离线演示。实际实验需要可用的公开行情，不需要绑定交易所。
 
 **1. 先把想法写成一个问题**
 
@@ -34,7 +38,7 @@
 
 选择 Binance Testnet 公开行情和 BTC、ETH、SOL 基准池。用 15 分钟 K 线，预测跨度选 8 根，也就是 2 小时。点「运行当前因子」，看未参与拟合的留出样本和覆盖率。样本太少时先不要下结论。
 
-[![留一段数据检查结果](../assets/factor-lab-018.png)](../assets/factor-lab-018.png)
+[![留一段数据检查结果](../assets/factor-lab-019.png)](../assets/factor-lab-019.png)
 
 **3. 把交易成本算进去**
 
@@ -44,7 +48,7 @@
 
 开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认公式、阈值和风险参数后，到策略库查看未上架的版本。想先观察时选「仅扫描」。自动执行需要另行确认。
 
-[![决定是否生成草稿](../assets/factor-costs-018.png)](../assets/factor-costs-018.png)
+[![决定是否生成草稿](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
 第二张图演示订阅界面。回测尚未完成，所以生成按钮不可用。参数仅说明操作方法。若行情不足，先检查交易所、产品、历史覆盖与网络，再继续。
 
@@ -76,7 +80,9 @@ Stop strategies, quit and keep the previous installer before manually replacing 
 
 ### First factor experiment
 
-Continue with free features. These offline screenshots show the 0.1.8 interface. Running the experiment requires public market data, without exchange keys.
+[Watch the 24-second walkthrough](https://stedvor.com/tour-en.html#demo)
+
+Continue with free features. These offline screenshots show the 0.1.9 interface. Running the experiment requires public market data, without exchange keys.
 
 **1. Start with a question**
 
@@ -86,7 +92,7 @@ Open Research → Factor Lab and choose Reversal. A factor is a rule for ranking
 
 Choose public Binance Testnet data and the BTC, ETH and SOL benchmark. Set 15-minute candles and a horizon of eight bars, or two hours. Run the current factor. Check coverage and the holdout sample, which was kept separate during fitting. A small sample may be inconclusive.
 
-[![Check a separate period](../assets/factor-lab-018.png)](../assets/factor-lab-018.png)
+[![Check a separate period](../assets/factor-lab-019.png)](../assets/factor-lab-019.png)
 
 **3. Include execution costs**
 
@@ -96,7 +102,7 @@ Configure a return backtest for the current formula. Check the pair, direction, 
 
 With eligible trial or subscription access, use Generate automated strategy on a qualifying backtest. Check the formula, thresholds and risk settings. The new version stays unpublished in the Strategy Library. “Scan only” generates signals without placing orders. Automatic execution requires separate confirmation.
 
-[![Decide whether to save a draft](../assets/factor-costs-018.png)](../assets/factor-costs-018.png)
+[![Decide whether to save a draft](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
 The second image shows the subscription view before a result is ready. The disabled generation button is expected. The settings illustrate the controls. If data is missing, check the venue, product, historical coverage and network first.
 

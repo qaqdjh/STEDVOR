@@ -6,6 +6,9 @@ labels: ""
 assignees: ""
 ---
 
+## Where did you get stuck? / 你在哪一步遇到了问题？
+Download, first launch, trial, upgrade or research / 下载、首次打开、领取体验、升级或研究
+
 ## Your use case / 使用场景
 What do you want to accomplish? / 你希望完成什么任务？
 

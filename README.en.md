@@ -22,9 +22,11 @@
 
 Run your first experiment for free, without exchange credentials. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
 
-[![STEDVOR 0.1.8 Factor Lab](assets/factor-lab-018.png)](assets/factor-lab-018.png)
+[Watch the 24-second walkthrough](https://stedvor.com/tour-en.html#demo) · See where to compare fees and slippage before running a backtest. Chinese interface with English captions.
 
-*0.1.8 revision 3f8287cc84 · Offline view of the free interface before running the experiment.*
+[![STEDVOR 0.1.9 Factor Lab](assets/factor-lab-019.png)](assets/factor-lab-019.png)
+
+*0.1.9 · Offline view of the free interface before running the experiment.*
 
 ## From testing an idea to reviewing a strategy
 
@@ -164,7 +166,7 @@ Choose the named macOS ZIP under Assets. Code → Download ZIP and Source code c
 
 ## Feedback
 
-Use this repository's **Issues** to discuss tasks, workflow improvements and unclear parts of the screenshots. Start with the [product feedback template](.github/ISSUE_TEMPLATE/product_feedback.md) and [feedback notes](docs/feedback.md).
+Use this repository's **Issues** to discuss tasks, workflow improvements and unclear parts of the screenshots. Start with the [product feedback template](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md) and [feedback notes](docs/feedback.md).
 
 Official contact: [stedvor.support@gmail.com](mailto:stedvor.support@gmail.com). WeChat ID: `stedvor`.
 
