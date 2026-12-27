@@ -22,7 +22,9 @@
 
 用免费功能就能完成第一次实验，无需绑定交易所。可以先看[图解教程](docs/quick-start.md#第一次因子实验)，或了解[免费与订阅的区别](docs/editions.md)和[安全与透明](https://stedvor.com/security.html)。
 
-[看 24 秒操作演示](https://stedvor.com/tour.html#demo) · 方向猜对了，涨幅够付手续费和滑点吗？看看如何在回测前检查这两项成本。
+[看 48 秒操作演示](https://stedvor.com/tour.html#demo) · [5 笔毛利为正，为什么扣费后没赚钱？](https://stedvor.com/tour.html#case-study)
+
+用同一组合成行情做了两次回测。只把手续费从零改成单边 0.05%，收益率就从 −7.72% 降到 −11.92%。视频演示如何检查结果、保存草稿并选择「仅扫描」。示例未下单。
 
 [![STEDVOR 0.1.9 因子实验室](assets/factor-lab-019.png)](assets/factor-lab-019.png)
 

@@ -22,7 +22,9 @@
 
 Run your first experiment for free, without exchange credentials. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
 
-[Watch the 24-second walkthrough](https://stedvor.com/tour-en.html#demo) · See where to compare fees and slippage before running a backtest. Chinese interface with English captions.
+[Watch the 48-second walkthrough](https://stedvor.com/tour-en.html#demo) · [Why did five trades with a gross profit have no net gain?](https://stedvor.com/tour-en.html#case-study)
+
+Two runs on the same synthetic prices returned −7.72% with no commission and −11.92% at 0.05% per side. The video shows the report, draft creation and Scan only setup. Chinese UI with English captions. No orders were placed.
 
 [![STEDVOR 0.1.9 Factor Lab](assets/factor-lab-019.png)](assets/factor-lab-019.png)
 

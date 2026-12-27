@@ -24,7 +24,7 @@
 
 ### 第一次因子实验
 
-[看 24 秒操作演示](https://stedvor.com/tour.html#demo)
+[看 48 秒操作演示](https://stedvor.com/tour.html#demo) · [查看 186 笔合成交易的手续费对照](https://stedvor.com/tour.html#case-study)
 
 选择「继续使用免费功能」。下图来自 0.1.9 的离线演示。实际实验需要可用的公开行情，不需要绑定交易所。
 
@@ -44,7 +44,7 @@
 
 **4. 决定是否生成草稿**
 
-开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认公式、阈值和风险参数后，到策略库查看未上架的版本。想先观察时选「仅扫描」。自动执行需要另行确认。
+开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认后只保存草稿。登录同一账号，在策略库打开详情，将该版本加入运行库。回到「运行策略」，在 Testnet 选「仅扫描」，核对版本、交易对与周期。扫描只生成信号。自动执行另需上架、授权与风控检查。
 
 [![决定是否生成草稿](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
@@ -78,7 +78,7 @@ Stop strategies, quit and keep the previous installer before manually replacing 
 
 ### First factor experiment
 
-[Watch the 24-second walkthrough](https://stedvor.com/tour-en.html#demo)
+[Watch the 48-second walkthrough](https://stedvor.com/tour-en.html#demo) · [Compare commissions across 186 simulated trades](https://stedvor.com/tour-en.html#case-study)
 
 Continue with free features. These offline screenshots show the 0.1.9 interface. Running the experiment requires public market data, without exchange keys.
 
@@ -98,7 +98,7 @@ Configure a return backtest for the current formula. Check the pair, direction, 
 
 **4. Decide whether to save a draft**
 
-With eligible trial or subscription access, use Generate automated strategy on a qualifying backtest. Check the formula, thresholds and risk settings. The new version stays unpublished in the Strategy Library. “Scan only” generates signals without placing orders. Automatic execution requires separate confirmation.
+With eligible trial or subscription access, use Generate automated strategy on a qualifying backtest. Check the formula, thresholds and risk settings. Confirm to save a draft. Sign in with the same account, open the version in the Strategy Library and add it to the run library. In Run strategy, select Testnet and Scan only. Check the version, pair and interval. Scanning only produces signals. Automated trading requires separate listing, authorization and risk checks.
 
 [![Decide whether to save a draft](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
