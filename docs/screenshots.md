@@ -2,6 +2,16 @@
 
 [English overview](../README.en.md) · [中文介绍](../README.md) · [Editions / 版本范围](editions.md)
 
+## 0.1.8 · 3f8287cc84
+
+[因子实验室 / Factor Lab](../assets/factor-lab-018.png) · [成本与策略草稿 / Costs and strategy draft](../assets/factor-costs-018.png)
+
+这两张图来自公开修订版的桌面界面，在离线隔离环境中分别展示免费和订阅入口。没有运行真实交易或生成回测收益。配置参数仅用来讲解操作。
+
+These two images show the public revision’s desktop interface with isolated free and subscription states. They illustrate settings before a run, without live trades or performance results.
+
+## 历史截图 / Earlier builds
+
 The five market, strategy and Testnet images are original screenshots supplied for this product presentation. They were copied without resizing, cropping or pixel changes. The backtest and AI images are the existing supplementary screenshots. The repository uses STEDVOR's existing brand assets.
 
 市场、策略与 Testnet 的五张图片为本次提供的原图，复制时未缩放、裁剪或改变像素。回测与 AI 图片为此前已有的补充截图。品牌图沿用 STEDVOR 原标志。
@@ -12,9 +22,9 @@ These historical screenshots illustrate the interface. See [current plans](editi
 
 ## Environment labels / 环境标识
 
-The five new images retain a global Mainnet / manual / real-funds badge. The first three show Mainnet public market data; the strategy image shows configuration; the last image's page labels and submit button explicitly identify Testnet. The global badge does not establish the execution environment of every panel, Mainnet account access, an order or a live trading result.
+The five earlier images retain a global Mainnet / manual / real-funds badge. The first three show Mainnet public market data; the strategy image shows configuration; the last image's page labels and submit button explicitly identify Testnet. The global badge does not establish the execution environment of every panel, Mainnet account access, an order or a live trading result.
 
-五张新图保留全局 Mainnet / Manual / 真实资金徽标。前三张展示 Mainnet 公开行情，策略图展示配置，最后一张的页内标识与提交按钮明确属于 Testnet。不能由全局徽标推断每个面板的执行环境，更不能据此推断 Mainnet 账户访问、下单或实盘结果。
+五张历史截图保留全局 Mainnet / Manual / 真实资金徽标。前三张展示 Mainnet 公开行情，策略图展示配置，最后一张的页内标识与提交按钮明确属于 Testnet。不能由全局徽标推断每个面板的执行环境，更不能据此推断 Mainnet 账户访问、下单或实盘结果。
 
 ## Market scanner / 市场扫描
 

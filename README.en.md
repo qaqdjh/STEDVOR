@@ -4,7 +4,7 @@
 
 <h1 align="center">STEDVOR</h1>
 
-<p align="center">A desktop quantitative workstation for market observation, research, Testnet execution and record review.</p>
+<p align="center"><strong>Test every trading idea before you trade.</strong><br>A quant trading workstation for Mac</p>
 
 <p align="center"><strong>STEDVOR 0.1.8</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8">GitHub Releases</a></p>
 
@@ -18,9 +18,26 @@
   <a href="docs/feedback.md">Feedback</a>
 </p>
 
-STEDVOR is for individuals and small teams who want to connect market observation, factor experiments, strategy research and test execution. Start with a market list, inspect market breadth and unusual moves, organize a research hypothesis, compare historical results, and practice execution and record review on Testnet.
+**Does a bigger drop lead to a stronger rebound?** Use Factor Lab to compare five-hour moves in BTC, ETH and SOL with returns over the next two hours. Then add fees and slippage to see what remains.
 
-The desktop workspace keeps these steps together while showing data sources, coverage, strategy versions and execution environments, so you can understand where a result came from and which inputs are missing.
+Run your first experiment for free, without exchange credentials. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
+
+[![STEDVOR 0.1.8 Factor Lab](assets/factor-lab-018.png)](assets/factor-lab-018.png)
+
+*0.1.8 revision 3f8287cc84 · Offline view of the free interface before running the experiment.*
+
+## From testing an idea to reviewing a strategy
+
+| Workflow | What you can do |
+| --- | --- |
+| Turn research into a strategy | Save an eligible factor backtest as a separate draft with its formula, thresholds and risk settings. |
+| Scan or automate | “Scan only” generates signals without placing orders. Automated execution requires a published strategy, a matching account, environment and product, plus authorization and risk checks. |
+| Watch for performance decay | Review recent settlements for the same strategy version. Incomplete data or too few trades prevent a conclusion. |
+| Check portfolio exposure | Compare gross and net exposure across strategies. Supported USDT perpetuals can be viewed together across the three exchanges. |
+| Compare a revision | On eligible reports, simulate a smaller position and save a separate comparison version. Test it on later data while the original stays unchanged. |
+| Move your research | Export an encrypted archive. Use the same account and a separate passphrase to restore it. Exchange keys, running state and original PDFs stay behind. |
+
+Some steps require eligible access and an exchange account. See [current product limits](docs/release-notes.md).
 
 ## Software scope and funds
 
@@ -29,12 +46,6 @@ STEDVOR is a market analysis and quantitative trading workstation for self-direc
 **Fees for paid software editions purchase a licence to use the software.** The developer does not receive users' trading capital or provide trading-fund deposits, custody, order matching or settlement services.
 
 Users manage their own exchange accounts, API permissions and operating decisions. For trading connections actually supported by an edition, the software submits orders through exchange APIs configured and authorized by the user. **If a supported live connection is used, orders execute in the user's own exchange account; the developer does not handle trading funds.**
-
-[![STEDVOR market scanner](assets/market-scanner.png)](assets/market-scanner.png)
-
-*An actual development-build interface. Click any screenshot to open the original. Prices and indicators are public market snapshots captured at that time.*
-
-> Screenshots illustrate earlier builds. They do not establish plan entitlements, access to a live account or trading results.
 
 ## Quick start
 
@@ -60,7 +71,13 @@ Inspect prices, 24-hour changes, turnover, intraday volatility, funding rates, o
 
 Source, freshness and coverage information remain visible. Missing fields are not treated as zero. Enhanced sources such as CoinGecko depend on your configuration; basic scanning does not require registering with those providers first.
 
-The opening screenshot shows this list. Here, Mainnet can identify public market data without establishing access to a real-money account.
+[![STEDVOR market scanner](assets/market-scanner.png)](assets/market-scanner.png)
+
+*An actual development-build interface. Click any screenshot to open the original. Prices and indicators are public market snapshots captured at that time.*
+
+> Screenshots illustrate earlier builds. They do not establish plan entitlements, access to a live account or trading results.
+
+Here, Mainnet can identify public market data without establishing access to a real-money account.
 
 ### Market analysis: understand the wider market
 
@@ -82,7 +99,7 @@ Set change and intraday-volatility conditions and organize matching markets into
 
 Organize formulas and templates, run statistical experiments, compare results and save candidates. Factor return backtests expose research outputs such as costs, equity and drawdown. Reports and exports help retain inputs and results for later comparison.
 
-Research candidates are kept distinct from execution strategies; saving a candidate does not authorize trading.
+After an eligible return backtest, users with access can generate a separate, unpublished strategy version. The original experiment stays available. Saving a draft does not start trading.
 
 ### Strategy library: manage rules, parameters and versions
 
@@ -134,6 +151,8 @@ See [screenshot context](docs/screenshots.md) for the full notes.
 This describes the product workflow. Edition entitlements and support for each trading product must be checked separately.
 
 ## Editions
+
+[Compare free and subscription features](docs/editions.md#english) · [Release and product limits](docs/release-notes.md)
 
 Free and subscription features share one installer. Free features need no activation. Paid features require online verification. Review [plans, prices and terms](https://stedvor.com/purchase-en.html) before purchase. Third-party fees are separate.
 

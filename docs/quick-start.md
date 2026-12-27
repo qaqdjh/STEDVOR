@@ -22,6 +22,34 @@
 
 选择 Testnet，进入「市场扫描」，确认交易所和产品，点击「刷新行情」，核对快照时间与数据来源。无需下单或启动机器人。缺失数据不等于零。
 
+### 第一次因子实验
+
+选择「继续使用免费功能」。下图来自 0.1.8 的离线演示。实际实验需要可用的公开行情，不需要绑定交易所。
+
+**1. 先把想法写成一个问题**
+
+打开「研究 → 因子实验室」，选「反转」。这里的因子是一种给品种排序的方法。过去 5 小时跌得越多，反转因子的分数越高。我们想知道，高分组接下来是否表现更好。
+
+**2. 留一段数据检查结果**
+
+选择 Binance Testnet 公开行情和 BTC、ETH、SOL 基准池。用 15 分钟 K 线，预测跨度选 8 根，也就是 2 小时。点「运行当前因子」，看未参与拟合的留出样本和覆盖率。样本太少时先不要下结论。
+
+[![留一段数据检查结果](../assets/factor-lab-018.png)](../assets/factor-lab-018.png)
+
+**3. 把交易成本算进去**
+
+点「配置当前公式收益回测」。核对交易对、方向、手续费、滑点与资金费口径，再点「启动完整交易收益回测」。比较扣费前后结果和最大回撤。这一步检验单个交易对的交易规则。前一步比较的是多个品种的相对表现。
+
+**4. 决定是否生成草稿**
+
+开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认公式、阈值和风险参数后，到策略库查看未上架的版本。想先观察时选「仅扫描」。自动执行需要另行确认。
+
+[![决定是否生成草稿](../assets/factor-costs-018.png)](../assets/factor-costs-018.png)
+
+第二张图演示订阅界面。回测尚未完成，所以生成按钮不可用。参数仅说明操作方法。若行情不足，先检查交易所、产品、历史覆盖与网络，再继续。
+
+[安全与透明](https://stedvor.com/security.html) · [功能对照](editions.md)
+
 ## English
 
 1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.8-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.8).
@@ -45,3 +73,31 @@ To explore public markets, select Testnet and open Market Scanner. Check the exc
 先停止策略、退出软件、保存上一版安装包，再从官网下载并手动替换。退出账号不等于撤销币安交易授权。换机请从账户中心退出旧设备。支持云同步的版本可在「设置 → 账户与订阅」上传并在新设备手动导入。交易所密钥需在新设备配置。请妥善保存同步口令。
 
 Stop strategies, quit and keep the previous installer before manually replacing the app. Signing out does not revoke Binance trading grants. Sign out old devices in the account portal. Where available, use Cloud sync in Account & subscription to upload and import on another Mac. Reconfigure exchange keys locally. Keep your sync passphrase safe.
+
+### First factor experiment
+
+Continue with free features. These offline screenshots show the 0.1.8 interface. Running the experiment requires public market data, without exchange keys.
+
+**1. Start with a question**
+
+Open Research → Factor Lab and choose Reversal. A factor is a rule for ranking markets. Here, a bigger drop in the last five hours gives a market a higher score. Do higher scores precede stronger returns?
+
+**2. Check a separate period**
+
+Choose public Binance Testnet data and the BTC, ETH and SOL benchmark. Set 15-minute candles and a horizon of eight bars, or two hours. Run the current factor. Check coverage and the holdout sample, which was kept separate during fitting. A small sample may be inconclusive.
+
+[![Check a separate period](../assets/factor-lab-018.png)](../assets/factor-lab-018.png)
+
+**3. Include execution costs**
+
+Configure a return backtest for the current formula. Check the pair, direction, fees, slippage and funding, then start the full return backtest. Compare results before and after costs and check maximum drawdown. The single-pair test answers a different question from the cross-market ranking.
+
+**4. Decide whether to save a draft**
+
+With eligible trial or subscription access, use Generate automated strategy on a qualifying backtest. Check the formula, thresholds and risk settings. The new version stays unpublished in the Strategy Library. “Scan only” generates signals without placing orders. Automatic execution requires separate confirmation.
+
+[![Decide whether to save a draft](../assets/factor-costs-018.png)](../assets/factor-costs-018.png)
+
+The second image shows the subscription view before a result is ready. The disabled generation button is expected. The settings illustrate the controls. If data is missing, check the venue, product, historical coverage and network first.
+
+[Security and transparency](https://stedvor.com/security-en.html) · [Compare features](editions.md#english)
