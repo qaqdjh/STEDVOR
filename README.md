@@ -168,6 +168,8 @@ Mainnet 在这里可以表示公开行情来源，并不等于已连接真实资
 
 欢迎通过本仓库的 **Issues** 讨论希望完成的任务、需要改进的流程，以及截图中不清楚的部分。可使用 [产品反馈模板](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md)，并参考 [反馈说明](docs/feedback.md)。
 
+账户、订单或订阅问题请登录[账户中心](https://license.stedvor.com/account?lang=zh)，选择 **联系支持 → 新建工单**。GitHub 问题公开可见，请勿附上账户资料或交易记录。无法登录时，请使用下方支持邮箱。
+
 官方联系邮箱：[stedvor.support@gmail.com](mailto:stedvor.support@gmail.com)。 微信号：`stedvor`。
 
 提交反馈时，请描述页面、操作步骤和预期结果；不要附上密钥、账户标识、交易数据库或私有报告。

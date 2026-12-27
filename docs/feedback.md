@@ -2,13 +2,25 @@
 
 [English overview](../README.en.md) · [中文介绍](../README.md)
 
-Official contact: [stedvor.support@gmail.com](mailto:stedvor.support@gmail.com). WeChat ID: `stedvor`.
+## 软件问题与建议 / Product feedback
 
-官方联系邮箱：[stedvor.support@gmail.com](mailto:stedvor.support@gmail.com)。 微信号：`stedvor`。
+[公开反馈](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md) · [Public issue template](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md)
 
-Use this repository's Issues for product requirements and experience discussions. Include your app version, macOS version and download source when reporting installation or login problems. An issue does not create an order, support contract or delivery commitment.
+请注明应用版本、macOS 版本、下载渠道和遇到问题的步骤。公开讨论请只用脱敏或示例数据。
 
-本仓库的 Issues 用于产品需求与体验讨论。遇到安装或登录问题时，请注明应用版本、macOS 版本和下载渠道。提交 Issue 不产生订单、支持合同或交付承诺。
+Include your app version, macOS version, download source and the step that went wrong. Use redacted or sample data in public posts.
+
+## 账户与订单 / Accounts and billing
+
+登录[账户中心](https://license.stedvor.com/account?lang=zh)，选择 **联系支持 → 新建工单**。账户问题请选择「账户与授权」，付款或订阅问题请选择「订单与订阅」。登录后可在「售后工单」查看回复。
+
+Sign in to [Account Center](https://license.stedvor.com/account?lang=en) and choose **Contact support → New ticket**. You can read replies under **Support tickets**.
+
+无法登录时，请写信至 [stedvor.support@gmail.com](mailto:stedvor.support@gmail.com)。微信号为 `stedvor`。请勿发送密码、验证码或 API 密钥。
+
+If you cannot sign in, email [stedvor.support@gmail.com](mailto:stedvor.support@gmail.com). Our WeChat ID is `stedvor`. Never share passwords, verification codes or API keys.
+
+提交 Issue 不产生订单、支持合同或交付承诺。Opening an issue does not create an order, support contract or delivery commitment.
 
 Useful details / 建议提供：
 

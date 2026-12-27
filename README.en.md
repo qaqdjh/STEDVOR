@@ -168,6 +168,8 @@ Choose the named macOS ZIP under Assets. Code → Download ZIP and Source code c
 
 Use this repository's **Issues** to discuss tasks, workflow improvements and unclear parts of the screenshots. Start with the [product feedback template](https://github.com/qaqdjh/STEDVOR/issues/new?template=product_feedback.md) and [feedback notes](docs/feedback.md).
 
+For account, order or subscription questions, sign in to [Account Center](https://license.stedvor.com/account?lang=en) and choose **Contact support → New ticket**. Issues are public. Keep account details and trading records private. If you cannot sign in, use the support email below.
+
 Official contact: [stedvor.support@gmail.com](mailto:stedvor.support@gmail.com). WeChat ID: `stedvor`.
 
 Describe the page, steps and expected outcome. Do not attach keys, account identifiers, trading databases or private reports.

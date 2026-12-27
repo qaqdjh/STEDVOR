@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 账户、订单与订阅（私密工单）
+    url: https://license.stedvor.com/account?lang=zh
+    about: 登录后选择「联系支持 → 新建工单」。无法登录时请使用官网支持邮箱。
+  - name: Private account and billing support
+    url: https://license.stedvor.com/account?lang=en
+    about: Sign in and choose Contact support → New ticket. If you cannot sign in, email support.

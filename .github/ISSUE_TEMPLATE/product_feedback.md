@@ -6,6 +6,11 @@ labels: ""
 assignees: ""
 ---
 
+<!--
+这里的内容公开可见。账户与订单请登录 https://license.stedvor.com/account?lang=zh 选择「联系支持 → 新建工单」。
+This issue is public. For account or billing questions, sign in at https://license.stedvor.com/account?lang=en and choose Contact support → New ticket.
+-->
+
 ## Where did you get stuck? / 你在哪一步遇到了问题？
 Download, first launch, trial, upgrade or research / 下载、首次打开、领取体验、升级或研究
 
