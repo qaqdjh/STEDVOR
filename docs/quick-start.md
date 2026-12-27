@@ -6,9 +6,7 @@
 
 1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
-3. 打开应用，可[看 24 秒操作演示](https://stedvor.com/tour.html#demo)
-
-选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
+3. 打开应用，可选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
 
 ### 首次打开
 
