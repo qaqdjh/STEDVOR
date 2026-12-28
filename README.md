@@ -4,7 +4,7 @@
 
 <h1 align="center">STEDVOR</h1>
 
-<p align="center"><strong>让每一个交易想法，都经过验证。</strong><br>Mac 上的一站式量化交易工作站</p>
+<p align="center"><strong>让每一个交易想法，都经过验证。</strong><br>Mac 上的金融数据分析与量化研究软件</p>
 
 <p align="center"><strong>STEDVOR 0.1.9</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full.html#packages">下载 Mac 版</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9">GitHub Releases</a></p>
 
@@ -45,7 +45,9 @@
 
 ## 软件定位与资金边界
 
-STEDVOR 是面向自主交易者的行情分析与量化交易工作台，适用于个人与小团队。提供行情观察与市场扫描、异动监控、因子研究、策略回测、收益分析，以及由用户配置并授权的人工与自动交易功能，受版本及交易产品的实际支持范围限制。当前接入加密资产市场；股票等市场计划逐步扩展，尚无可用版本或确定的上线时间。
+STEDVOR 是面向个人投资者和小型团队的金融数据分析与量化研究软件。你可以扫描加密资产行情、跟踪异动、研究因子、回测策略并复盘收益。手动下单和自动交易需要用户配置并授权，具体范围取决于版本、账户权益和所选交易产品。
+
+A 股、美股和港股数据接入仍在规划中，当前版本不提供股票行情或交易功能。上线时间尚未确定。
 
 **付费软件版本的费用对应软件使用许可。** 开发者不接收用户交易本金，也不提供交易资金充值、托管、撮合或结算服务。
 

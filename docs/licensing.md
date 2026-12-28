@@ -16,9 +16,13 @@ Free access grants no open-source license. See [editions](editions.md).
 
 ## Software scope and funds / 软件定位与资金边界
 
-STEDVOR is a market analysis and quantitative trading workstation for self-directed traders, including individuals and small teams. It provides market observation and scanning, unusual-activity monitoring, factor research, strategy backtesting, performance analysis, and user-configured and authorized manual and automated trading, subject to the actual support of each edition and trading product. Current connections cover crypto-asset markets. Stocks and other markets are planned for gradual expansion, with no available version or confirmed launch date.
+STEDVOR is financial data analysis and quantitative research software for individual investors and small teams. You can scan crypto markets, track unusual moves, research factors, backtest strategies and review performance. Manual and automated trading require user configuration and authorization. Availability depends on the edition, account entitlements and trading product.
 
-STEDVOR 是面向自主交易者的行情分析与量化交易工作台，适用于个人与小团队。提供行情观察与市场扫描、异动监控、因子研究、策略回测、收益分析，以及由用户配置并授权的人工与自动交易功能，受版本及交易产品的实际支持范围限制。当前接入加密资产市场；股票等市场计划逐步扩展，尚无可用版本或确定的上线时间。
+Data for China A-shares, US stocks and Hong Kong stocks is planned. Stock quotes and trading are not available in this version. No launch date has been set.
+
+STEDVOR 是面向个人投资者和小型团队的金融数据分析与量化研究软件。你可以扫描加密资产行情、跟踪异动、研究因子、回测策略并复盘收益。手动下单和自动交易需要用户配置并授权，具体范围取决于版本、账户权益和所选交易产品。
+
+A 股、美股和港股数据接入仍在规划中，当前版本不提供股票行情或交易功能。上线时间尚未确定。
 
 Fees for paid software editions purchase a licence to use the software. The developer does not receive users' trading capital or provide trading-fund deposits, custody, order matching or settlement services.
 

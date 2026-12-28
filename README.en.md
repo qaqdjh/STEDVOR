@@ -4,7 +4,7 @@
 
 <h1 align="center">STEDVOR</h1>
 
-<p align="center"><strong>Test every trading idea before you trade.</strong><br>A quant trading workstation for Mac</p>
+<p align="center"><strong>Test every trading idea before you trade.</strong><br>Financial data analysis and quantitative research for Mac</p>
 
 <p align="center"><strong>STEDVOR 0.1.9</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9">GitHub Releases</a></p>
 
@@ -45,7 +45,9 @@ Some steps require eligible access and an exchange account. See [current product
 
 ## Software scope and funds
 
-STEDVOR is a market analysis and quantitative trading workstation for self-directed traders, including individuals and small teams. It provides market observation and scanning, unusual-activity monitoring, factor research, strategy backtesting, performance analysis, and user-configured and authorized manual and automated trading, subject to the actual support of each edition and trading product. Current connections cover crypto-asset markets. Stocks and other markets are planned for gradual expansion, with no available version or confirmed launch date.
+STEDVOR is financial data analysis and quantitative research software for individual investors and small teams. You can scan crypto markets, track unusual moves, research factors, backtest strategies and review performance. Manual and automated trading require user configuration and authorization. Availability depends on the edition, account entitlements and trading product.
+
+Data for China A-shares, US stocks and Hong Kong stocks is planned. Stock quotes and trading are not available in this version. No launch date has been set.
 
 **Fees for paid software editions purchase a licence to use the software.** The developer does not receive users' trading capital or provide trading-fund deposits, custody, order matching or settlement services.
 
