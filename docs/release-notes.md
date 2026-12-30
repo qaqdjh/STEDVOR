@@ -4,13 +4,17 @@
 
 ## STEDVOR 0.1.9
 
+修订版 `2e61dbaf83` 更新了工作台跨钱包余额和因子研究的完整依据，修复实时行情连接与断网恢复。同名设备现在有独立编号，被远程退出的设备会清除旧列表并提示重新登录。
+
+Revision `2e61dbaf83` shows balances across wallets and the full rationale for factor research. It fixes live market connections and recovery after a network interruption. Devices with the same name now have distinct identifiers. A remotely signed-out device clears its old device list and prompts for sign-in.
+
 从市场扫描带入因子实验，先读公式和样本条件，再核对扣费后的结果。符合条件时可以预览策略草稿，确认保存后仍需单独启用。工作台精简了行情提示，余额显示来源和更新时间。未配置 AI 时可直接找到设置入口。
 
 Take a market idea into Factor Lab, check the formula and sample requirements, then compare results after costs. Preview eligible strategy drafts before saving. Starting a strategy requires a separate action. The dashboard shows balance sources and update times, and AI setup is easier to find.
 
-本版为 0.1.9，应用内构建号为 20261227042828864。更新前请先停止策略、退出应用并备份旧版。
+当前下载为 0.1.9 修订版 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
 
-Version 0.1.9 has build number 20261227042828864. Stop strategies, quit the app and back up the previous version before upgrading.
+The current 0.1.9 download is revision `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
 
 **0.1.9 交易限制**　OKX 杠杆现货，以及 Bitget UTA 的杠杆现货、币本位交割和新币本位永续，暂不支持主网手动或自动开仓、加仓。其他产品仍受账户模式、地区、交易所权限和风控限制。[查看交易条件](https://stedvor.com/security.html#q4)
 

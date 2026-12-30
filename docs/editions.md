@@ -6,7 +6,7 @@
 
 ## 免费功能和订阅权益
 
-0.1.9 修订版 3927b2f8d6 只需下载安装一次。首次打开可选择「继续使用免费功能」。
+0.1.9 修订版 2e61dbaf83 只需下载安装一次。首次打开可选择「继续使用免费功能」。
 
 | 任务 | 长期免费 | 订阅可用 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 
 ## English
 
-One installer covers both free and subscription access in 0.1.9 revision 3927b2f8d6. Choose free features at first launch.
+One installer covers both free and subscription access in 0.1.9 revision 2e61dbaf83. Choose free features at first launch.
 
 | Task | Free | With subscription |
 | --- | --- | --- |

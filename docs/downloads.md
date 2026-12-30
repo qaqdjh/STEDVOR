@@ -6,12 +6,12 @@
 
 [官网自动校验](https://stedvor.com/download-full.html#packages) · [Verified website download](https://stedvor.com/download-full-en.html#packages) · [GitHub Assets](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) · [安装与登录 / First launch](quick-start.md)
 
-- ZIP   `STEDVOR-0.1.9-macos-arm64.zip` (30,860,039 bytes)
-- SHA-256   `3927b2f8d6f76bb6d00830d2cd5e0a637b8fa0e3fa23fe8141e44516ef5cc747`
+- ZIP   `STEDVOR-0.1.9-macos-arm64.zip` (30,867,575 bytes)
+- SHA-256   `2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09`
 
-本版为 0.1.9，应用内构建号为 20261227042828864。更新前请先停止策略、退出应用并备份旧版。
+当前下载为 0.1.9 修订版 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
 
-Version 0.1.9 has build number 20261227042828864. Stop strategies, quit the app and back up the previous version before upgrading.
+The current 0.1.9 download is revision `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
 
 官网自动校验后保存。GitHub 请滚动到 Assets，展开列表，选择上面的文件名，保留第三方许可通知。Code → Download ZIP 和 Source code 是仓库资料。
 
