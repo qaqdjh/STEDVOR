@@ -1,0 +1,97 @@
+name: Deliver verified STEDVOR macOS revision 2e61dbaf83
+on:
+  push:
+    branches: [codex/deliver-0.1.9-2e61dbaf83]
+permissions:
+  contents: write
+concurrency: stedvor-release-v0.1.9
+jobs:
+  publish:
+    if: github.repository == 'qaqdjh/STEDVOR' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Validate approved release files
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://stedvor.com/releases/v0.1.9
+          rev=2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09
+          zip=STEDVOR-0.1.9-macos-arm64.zip
+          for f in "$zip.part1" "$zip.part2" SHA256SUMS.txt; do
+            curl --proto '=https' --fail --silent --show-error --max-time 120 "$base/$f?revision=$rev" -o "$f"
+          done
+          echo "f7d996e8cfdf1d29b65171907f4f18c2e7782f326eb1377302c83b76b94e68f7  $zip.part1" | sha256sum -c -
+          echo "e61485ab6afa9a6cf517af7e0e947f007dbc50fc238775173cd489791207ac6c  $zip.part2" | sha256sum -c -
+          echo '0b64ce24424ec434c5b38dde6d1b3eaa224af6562af6c8c75e7bad7e974bc314  SHA256SUMS.txt' | sha256sum -c -
+          cat "$zip.part1" "$zip.part2" > "$zip"
+          echo "$rev  $zip" | sha256sum -c -
+          test "$(stat -c %s "$zip")" = 30867575
+      - name: Stage and switch the two verified release assets
+        shell: bash
+        env:
+          GH_REPO: qaqdjh/STEDVOR
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GH_REPO/releases"
+          rid=499434377
+          zip=STEDVOR-0.1.9-macos-arm64.zip
+          sums=SHA256SUMS.txt
+          asset() { gh api "$api/$rid" | jq -er --arg n "$1" '.assets[] | select(.name==$n) | .id'; }
+          rename() { gh api --method PATCH "$api/assets/$1" -f name="$2" --silent; }
+          gh api "$api/latest" > before.json
+          jq -e --arg zip "$zip" --arg sums "$sums" '.id==499434377 and .tag_name=="v0.1.9" and .draft==false and .prerelease==false and .immutable==false and (.assets|length)==3 and any(.assets[];.id==951675001 and .name==$zip and .digest=="sha256:3927b2f8d6f76bb6d00830d2cd5e0a637b8fa0e3fa23fe8141e44516ef5cc747") and any(.assets[];.id==951675006 and .name==$sums and .digest=="sha256:8418e8943ca276a7c29c0a06f15739df078f7317254842220ce8653e46d78157") and any(.assets[];.id==951674995 and .name=="THIRD-PARTY-NOTICES.txt" and .digest=="sha256:56a33c9259d1221586261c71fb867878eb0f44ae98a6e0bf7e54eff387686b46")' before.json
+          jq -jr .body before.json > previous-notes.md
+          echo '91a59bd25280155e133e9894f2c3c6d984fb117845768e8072583f02dac8eeb7  previous-notes.md' | sha256sum -c -
+          cp "$zip" "$zip.incoming-2e61dbaf83"
+          cp "$sums" "$sums.incoming-2e61dbaf83"
+          gh release upload v0.1.9 "$zip.incoming-2e61dbaf83" "$sums.incoming-2e61dbaf83"
+          newZip=$(asset "$zip.incoming-2e61dbaf83")
+          newSums=$(asset "$sums.incoming-2e61dbaf83")
+          test "$(gh api "$api/assets/$newZip" --jq .digest)" = sha256:2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09
+          test "$(gh api "$api/assets/$newSums" --jq .digest)" = sha256:0b64ce24424ec434c5b38dde6d1b3eaa224af6562af6c8c75e7bad7e974bc314
+          restore() {
+            trap - ERR
+            set +e
+            rename "$newZip" "$zip.incoming-2e61dbaf83"
+            rename "$newSums" "$sums.incoming-2e61dbaf83"
+            rename 951675001 "$zip"
+            rename 951675006 "$sums"
+            gh api --method PATCH "$api/$rid" -F body=@previous-notes.md --silent
+            exit 1
+          }
+          trap restore ERR
+          rename 951675001 "$zip.previous-3927b2f8d6"
+          rename "$newZip" "$zip"
+          rename 951675006 "$sums.previous-3927b2f8d6"
+          rename "$newSums" "$sums"
+          cat > new-notes.md <<'NOTES'
+          **macOS 26+ · Apple Silicon (arm64) · 2e61dbaf83**
+          
+          在下方 Assets 下载 STEDVOR-0.1.9-macos-arm64.zip。因子实验室新增公式说明和成本核对，符合条件的结果可预览策略草稿。保存后需另行启动。工作台显示余额来源和更新时间，未配置 AI 时可直接前往设置。
+          
+          本次修订更新跨钱包余额和因子研究的完整依据，修复实时行情连接和断网恢复。设备列表可区分重名设备，远程退出后会清除旧列表。
+          
+          升级前停止策略、退出应用并备份旧版。请核对 SHA-256。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。研究及回测结果不保证未来收益。
+          
+          Download STEDVOR-0.1.9-macos-arm64.zip under Assets. Factor Lab explains formulas and costs, and lets you preview eligible strategy drafts. Starting a strategy requires a separate action. The dashboard shows balance sources and timestamps. AI setup is easier to find.
+          
+          This revision improves balances across wallets and the full factor research rationale. It fixes streaming market data, reconnection, duplicate device names and stale device lists after remote sign-out.
+          
+          Stop strategies, quit the app and back up the previous version before upgrading. Check the SHA-256 below. This build is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch instructions](https://stedvor.com/download-full-en.html#installation). Backtests do not guarantee future returns.
+          
+          SHA-256
+          
+          2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09
+          NOTES
+          gh api --method PATCH "$api/$rid" -F body=@new-notes.md --silent
+          test "$(asset "$zip")" = "$newZip"
+          test "$(asset "$sums")" = "$newSums"
+          gh api "$api/$rid" > updated.json
+          jq -jr .body updated.json > actual-notes.md
+          cmp actual-notes.md new-notes.md
+          trap - ERR
+          gh api --method DELETE "$api/assets/951675001" --silent
+          gh api --method DELETE "$api/assets/951675006" --silent
+          gh api "$api/latest" --jq '{tag_name,id,assets:[.assets[] | {name,id,digest,size}]}'
