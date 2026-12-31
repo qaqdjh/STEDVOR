@@ -57,7 +57,7 @@ Users manage their own exchange accounts, API permissions and operating decision
 
 1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.9-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9).
 2. Verify and unpack the ZIP. Drag STEDVOR to Applications. The app is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch guide](https://stedvor.com/download-full-en.html#installation).
-3. Continue with free features or sign in separately in the app with your purchasing account. On a personal Mac, select Remember this device to stay signed in.
+3. Choose Continue with free features, or enter your website username in the app and use your password or Sign in with browser. On a personal Mac, select Remember this device to stay signed in.
 
 ## What you can do
 

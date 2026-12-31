@@ -12,9 +12,9 @@ Revision `2e61dbaf83` shows balances across wallets and the full rationale for f
 
 Take a market idea into Factor Lab, check the formula and sample requirements, then compare results after costs. Preview eligible strategy drafts before saving. Starting a strategy requires a separate action. The dashboard shows balance sources and update times, and AI setup is easier to find.
 
-当前下载为 0.1.9 修订版 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
+在「设置 → 系统与更新」查看本机修订号，本次 0.1.9 为 `20261228191759890`。安装包另用完整 SHA-256 校验，前十位为 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
 
-The current 0.1.9 download is revision `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
+In Settings → System & updates, the local revision for this 0.1.9 release is `20261228191759890`. Verify the installer ZIP separately with the full SHA-256, which starts with `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
 
 **0.1.9 交易限制**　OKX 杠杆现货，以及 Bitget UTA 的杠杆现货、币本位交割和新币本位永续，暂不支持主网手动或自动开仓、加仓。其他产品仍受账户模式、地区、交易所权限和风控限制。[查看交易条件](https://stedvor.com/security.html#q4)
 

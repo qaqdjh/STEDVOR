@@ -57,7 +57,7 @@ A 股、美股和港股数据接入仍在规划中，当前版本不提供股票
 
 1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
-3. 打开应用，可选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
+3. 打开应用，可选择「继续使用免费功能」。要使用账号权益，在桌面输入官网用户名，选择密码或「用浏览器登录」。在个人 Mac 上勾选「记住此设备」可保持登录。
 
 ## 你可以用它做什么
 

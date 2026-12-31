@@ -9,9 +9,9 @@
 - ZIP   `STEDVOR-0.1.9-macos-arm64.zip` (30,867,575 bytes)
 - SHA-256   `2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09`
 
-当前下载为 0.1.9 修订版 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
+在「设置 → 系统与更新」查看本机修订号，本次 0.1.9 为 `20261228191759890`。安装包另用完整 SHA-256 校验，前十位为 `2e61dbaf83`。更新前请先停止策略、退出应用并备份旧版。
 
-The current 0.1.9 download is revision `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
+In Settings → System & updates, the local revision for this 0.1.9 release is `20261228191759890`. Verify the installer ZIP separately with the full SHA-256, which starts with `2e61dbaf83`. Stop strategies, quit the app and back up the previous version before upgrading.
 
 官网自动校验后保存。GitHub 请滚动到 Assets，展开列表，选择上面的文件名，保留第三方许可通知。Code → Download ZIP 和 Source code 是仓库资料。
 

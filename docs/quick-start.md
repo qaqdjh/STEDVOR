@@ -6,7 +6,7 @@
 
 1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
-3. 打开应用，可选择「继续使用免费功能」。使用付费功能时，请在桌面端单独登录购买账号。在个人 Mac 上勾选「记住此设备」可保持登录。
+3. 打开应用，可选择「继续使用免费功能」。要使用账号权益，在桌面输入官网用户名，选择密码或「用浏览器登录」。在个人 Mac 上勾选「记住此设备」可保持登录。
 
 ### 首次打开
 
@@ -16,7 +16,7 @@
 
 ### 登录和重开
 
-在「设置 → 账户与订阅 → 登录 / 注册」使用 STEDVOR 用户名和密码。首次注册按提示验证邮箱，保存恢复码，回到桌面端登录。网页登录仅本页有效，刷新或关闭后需重新登录。订阅用户可在「订阅与授权」查看权益。
+首次注册请按提示验证邮箱并保存恢复码。回到「设置 → 账户与订阅 → 登录 / 注册」，输入官网用户名，按提示确认协议。选择「用浏览器登录」时，在网页核对桌面显示的确认码并授权，再返回应用；也可直接用密码登录。订阅用户可在「订阅与授权」查看权益。
 
 ### 试用公开行情
 
@@ -44,7 +44,7 @@
 
 **4. 决定是否生成草稿**
 
-开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认后只保存草稿。登录同一账号，在策略库打开详情，将该版本加入运行库。回到「运行策略」，在 Testnet 选「仅扫描」，核对版本、交易对与周期。扫描只生成信号。自动执行另需上架、授权与风控检查。
+开通订阅或相应体验权益后，在符合条件的回测结果中点「生成自动交易策略」。确认后只保存草稿。在「策略库」选 Testnet，打开刚生成的草稿详情，点「上架运行库」。回到同一张策略卡，点「运行策略」并选「仅扫描」，核对版本、交易对与周期后确认启动扫描。扫描只生成信号。自动执行另需上架、授权与风控检查。
 
 [![决定是否生成草稿](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
@@ -56,13 +56,13 @@
 
 1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.9-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9).
 2. Verify and unpack the ZIP. Drag STEDVOR to Applications. The app is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch guide](https://stedvor.com/download-full-en.html#installation).
-3. Continue with free features or sign in separately in the app with your purchasing account. On a personal Mac, select Remember this device to stay signed in.
+3. Choose Continue with free features, or enter your website username in the app and use your password or Sign in with browser. On a personal Mac, select Remember this device to stay signed in.
 
 Open STEDVOR from Applications. If Apple cannot verify the app, click Done. Only after confirming the source and checksum, go to System Settings → Privacy & Security → Security, locate STEDVOR, select Open Anyway, confirm again and authenticate if prompted. [Apple guidance](https://support.apple.com/en-us/102445)
 
 If macOS reports malware or damage, or the option is missing, stop and [contact support](feedback.md). Keep system security enabled.
 
-In Settings → Account & subscription → Sign in / Register, use your STEDVOR username and password. When registering, verify your email if prompted, save your recovery code and return to the app. Closing or reloading the web page ends its session. View entitlements under Subscription & access.
+When registering, verify your email if prompted and save your recovery code. In the app, open Settings → Account & subscription → Sign in / Register, enter your website username and review the agreement if prompted. Select Sign in with browser, match the code shown in the app and approve it on the website, then return to the app. You can also sign in with your password. View entitlements under Subscription & access.
 
 To explore public markets, select Testnet and open Market Scanner. Check the exchange and product, refresh prices and check the timestamp. No order or bot is needed.
 
@@ -98,7 +98,7 @@ Configure a return backtest for the current formula (配置当前公式收益回
 
 **4. Decide whether to save a draft**
 
-With eligible trial or subscription access, select Generate automated strategy (生成自动交易策略) on a qualifying backtest. Check the formula, thresholds and risk settings. Confirm to save a draft. Sign in with the same account, open the version in the Strategy Library and add it to the run library (加入运行库). In Run strategy (运行策略), select Testnet and Scan only (仅扫描). Check the version, pair and interval. Scanning only produces signals. Automated trading requires separate listing, authorization and risk checks.
+With eligible trial or subscription access, select Generate automated strategy (生成自动交易策略) on a qualifying backtest. Check the formula, thresholds and risk settings. Confirm to save a draft. In Strategy Library, select Testnet, open the new draft and add it to the run library (上架运行库). On the same card, choose Run strategy (运行策略), then Scan only (仅扫描). Check the version, pair and interval before confirming the scan. Scanning only produces signals. Automated trading requires separate listing, authorization and risk checks.
 
 [![Decide whether to save a draft](../assets/factor-costs-019.png)](../assets/factor-costs-019.png)
 
