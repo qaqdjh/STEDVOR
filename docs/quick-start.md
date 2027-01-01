@@ -1,10 +1,10 @@
 # 安装与登录 / Quick start
 
-[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.9](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9)
+[中文首页](../README.md) · [English overview](../README.en.md) · [0.1.10](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10)
 
 [English](#english) · [校验文件 / Verify ZIP](downloads.md)
 
-1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
+1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10) 的 Assets 中选择 `STEDVOR-0.1.10-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
 3. 打开应用，可选择「继续使用免费功能」。要使用账号权益，在桌面输入官网用户名，选择密码或「用浏览器登录」。在个人 Mac 上勾选「记住此设备」可保持登录。
 
@@ -54,7 +54,7 @@
 
 ## English
 
-1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.9-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9).
+1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.10-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10).
 2. Verify and unpack the ZIP. Drag STEDVOR to Applications. The app is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch guide](https://stedvor.com/download-full-en.html#installation).
 3. Choose Continue with free features, or enter your website username in the app and use your password or Sign in with browser. On a personal Mac, select Remember this device to stay signed in.
 
@@ -72,9 +72,27 @@ To explore public markets, select Testnet and open Market Scanner. Check the exc
 
 ## 更新和换机 / Updates and migration
 
-先停止策略、退出软件、保存上一版安装包，再从官网下载并手动替换。退出账号不等于撤销币安交易授权。换机请从账户中心退出旧设备。支持云同步的版本可在「设置 → 账户与订阅」上传并在新设备手动导入。交易所密钥需在新设备配置。请妥善保存同步口令。
+1. 暂停使用过的账户及环境中正在运行的策略和独立扫描器，确认都已停止。记下「设置 → 系统与更新」中的修订号及「数据与存储」中的实际目录。
+2. 在旧应用「设置 → 备份与恢复」创建备份，将备份 ZIP 复制到数据目录以外。退出应用，在访达中拷贝整个旧应用到独立的修订号文件夹，或保留该修订的原安装 ZIP。核对新包后替换「应用程序」中的应用，从那里打开。
+3. 核对新修订号以及既有策略和研究记录。数据目录相同时，就地升级沿用原数据。只有两边目录确实不同且需要迁移时，才备份目标数据并暂存、恢复来源备份。
+4. 需要回退时，先保留升级后新增的资料，退出新版并把保存的旧应用拷回「应用程序」。只有旧版正常打开且需要还原资料时，才使用由该修订创建的升级前备份。遇到不兼容或无法启动，请保留原件并联系支持。[两种目录的具体操作与回退](https://stedvor.com/download-full.html#basic-migration)
 
-Stop strategies, quit and keep the previous installer before manually replacing the app. Signing out does not revoke Binance trading grants. Sign out old devices in the account portal. Where available, use Cloud sync in Account & subscription to upload and import on another Mac. Reconfigure exchange keys locally. Keep your sync passphrase safe.
+1. Stop active strategies and standalone scanners in each account and environment you used. Confirm both have stopped. Note the old revision under Settings → System & updates and the actual directories under Data & storage.
+2. In the old app, create a backup under Settings → Backup & restore and copy its ZIP outside the data directory. Quit the app. In Finder, copy the entire old app to a separate folder named after its revision, or save its original installer ZIP. After verifying the new installer, replace the app in Applications and open it there.
+3. Check the new revision and your existing strategies and research records. When the data directory is the same, the new app uses the existing data. Only migrate a backup if the directories actually differ and you want to transfer data. Back up the destination before staging the source backup.
+4. To roll back, save any records created since the update first. Quit the new app, copy the saved old app back to Applications and open it. If data also needs restoring and the old app opens, use a pre-upgrade backup created by that revision. If the app cannot open or reports incompatible data, keep both copies and contact support. [Directory-specific steps and rollback](https://stedvor.com/download-full-en.html#basic-migration)
+
+### 换到另一台 Mac
+
+1. 在旧 Mac 保持登录，打开「设置 → 账户与订阅」。要带走最新的标准策略、自选和布局，选「上传到云端」并保管好同步口令。要带走因子、策略历史或已完成的回测，使用有效体验或订阅权益，进入「研究档案迁移」，点「导出加密档案」。保存档案文件并单独保管档案口令。
+2. 在新 Mac 登录同一账号。从云端导入时输入同步口令；恢复研究时，把档案文件复制到新 Mac，点「打开换机档案」，输入档案口令并预览。按需恢复策略历史或重放回测，核对策略版本和结果。
+3. 两台 Mac 可以同时登录。旧机不再使用时，可从设备列表退出旧设备。交易所密钥须在新机配置；恢复的策略是独立草稿，需要自行上架和启动。退出账号会保留已有的币安交易授权。
+
+### Move to another Mac
+
+1. Stay signed in on the old Mac and open Settings → Account & subscription. Choose **Upload** in Cloud sync to take your latest standard strategies, watchlists and layouts with you. Keep the sync passphrase. For factors, strategy history or completed backtests, use an active trial or subscription, open **Research archive** and choose **Export encrypted archive**. Save the file and keep its archive passphrase separately.
+2. Sign in to the same account on the new Mac. Use the sync passphrase to import a cloud snapshot. For research records, copy the archive to the new Mac, choose **Open an archive from another device**, enter its passphrase and review the preview. Restore strategy history or replay a backtest as needed, then check the versions and results.
+3. Both Macs can stay signed in. When you retire the old Mac, you can sign it out from the device list. Configure exchange keys on the new Mac. Restored strategies are independent drafts that you can publish to the run library and start separately. Signing out preserves existing Binance trading grants.
 
 ### First factor experiment
 

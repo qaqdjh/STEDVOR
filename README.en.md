@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Test every trading idea before you trade.</strong><br>Financial data analysis and quantitative research for Mac</p>
 
-<p align="center"><strong>STEDVOR 0.1.9</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9">GitHub Releases</a></p>
+<p align="center"><strong>STEDVOR 0.1.10</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full-en.html#packages">Download for Mac</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10">GitHub Releases</a></p>
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
@@ -20,7 +20,7 @@
 
 **Does a bigger drop lead to a stronger rebound?** Use Factor Lab to compare five-hour moves in BTC, ETH and SOL with returns over the next two hours. Then add fees and slippage to see what remains.
 
-Run your first experiment for free, without exchange credentials. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
+Choose **Continue with free features** and open **Research → Factor Lab → Reversion**. Read the formula, run the experiment, then backtest one market with fees and slippage. Compare the results before and after costs. No exchange account is required. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
 
 [Watch the 48-second walkthrough](https://stedvor.com/tour-en.html#demo) · [Why did five trades with a gross profit have no net gain?](https://stedvor.com/tour-en.html#case-study)
 
@@ -55,7 +55,7 @@ Users manage their own exchange accounts, API permissions and operating decision
 
 ## Quick start
 
-1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.9-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9).
+1. Check for Apple Silicon and macOS 26 or later. Use the [verified website download](https://stedvor.com/download-full-en.html#packages) or choose `STEDVOR-0.1.10-macos-arm64.zip` under Assets on the [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10).
 2. Verify and unpack the ZIP. Drag STEDVOR to Applications. The app is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch guide](https://stedvor.com/download-full-en.html#installation).
 3. Choose Continue with free features, or enter your website username in the app and use your password or Sign in with browser. On a personal Mac, select Remember this device to stay signed in.
 
@@ -71,7 +71,7 @@ Users manage their own exchange accounts, API permissions and operating decision
 
 ## Features and screenshots
 
-> STEDVOR 0.1.9 · Offline examples with synthetic data. The screens include subscription features. No live accounts or trading results are shown.
+> Portfolio risk and performance alerts show the 0.1.10 interface. The other screenshots show 0.1.9. All examples use offline sample data. The screens include subscription features. No live accounts or trading results are shown.
 
 ### Dashboard · Where did this balance come from?
 
@@ -136,16 +136,16 @@ Check the exchange, product and Testnet account before starting a simulation.
 
 Compare long and short exposure across three venues for USDT perpetuals in the same Testnet environment.
 
-[![STEDVOR 0.1.9 · Portfolio risk](assets/portfolio-risk-019.png)](assets/portfolio-risk-019.png)
+[![STEDVOR 0.1.10 · Portfolio risk](assets/portfolio-risk-0.1.10-en.png)](assets/portfolio-risk-0.1.10-en.png)
 
 </details>
 
 <details>
 <summary>Performance alerts</summary>
 
-The latest 15 verified settlements of one version form three groups. Falling average net returns ending below zero trigger an alert without changing positions.
+For each strategy version and trading pair, the latest 15 verified settlements form three chronological groups of five. An alert appears when the mean net return per trade falls from one group to the next and the last mean is negative. Positions stay unchanged.
 
-[![STEDVOR 0.1.9 · Performance alerts](assets/strategy-decay-019.png)](assets/strategy-decay-019.png)
+[![STEDVOR 0.1.10 · Performance alerts](assets/strategy-decay-0.1.10-en.png)](assets/strategy-decay-0.1.10-en.png)
 
 </details>
 
@@ -195,7 +195,7 @@ Free and subscription features share one installer. Free features need no activa
 
 ## Platform and downloads
 
-[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) · [Install and sign in](docs/quick-start.md#english) · [Checksum](docs/downloads.md)
+[Website download](https://stedvor.com/download-full-en.html#packages) · [GitHub release](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10) · [Install and sign in](docs/quick-start.md#english) · [Checksum](docs/downloads.md)
 
 Choose the named macOS ZIP under Assets. Code → Download ZIP and Source code contain this documentation only.
 

@@ -1,10 +1,10 @@
-# STEDVOR 0.1.9 · 截图说明 / Screenshot guide
+# STEDVOR · 截图说明 / Screenshot guide
 
 [中文首页](../README.md) · [English overview](../README.en.md) · [版本与权益 / Plans](editions.md) · [下载与校验 / Verify the build](downloads.md)
 
-构建号 20261227042828864。以下截图使用正式版前端和离线模拟数据。图中包含免费与订阅功能。界面里的报价、收益、持仓和提醒只用于演示操作，不能作为真实交易或历史业绩的证明。
+组合风险和策略衰减使用 0.1.10。其余截图来自 0.1.9 正式版（构建 20261227042828864）。所有截图均使用离线示例数据。图中包含免费与订阅功能。界面里的报价、收益、持仓和提醒只用于演示操作，不能作为真实交易或历史业绩的证明。
 
-Build 20261227042828864. These screenshots use the released desktop interface with offline sample data. They include free and subscription features. Prices, performance, positions and alerts are illustrative. No live trading account was used.
+Portfolio risk and performance alerts use the 0.1.10 interface. All other screenshots use release 0.1.9, build 20261227042828864. All use offline sample data. They include free and subscription features. Prices, performance, positions and alerts are illustrative. No live trading account was used.
 
 ## 工作台 / Dashboard
 
@@ -84,15 +84,19 @@ Review the BTCUSDT chart and example positions in the Testnet workspace.
 
 Compare long and short exposure across three venues for USDT perpetuals in the same Testnet environment.
 
-[![STEDVOR 0.1.9 · Portfolio risk](../assets/portfolio-risk-019.png)](../assets/portfolio-risk-019.png)
+[![STEDVOR 0.1.10 · 组合风险](../assets/portfolio-risk-0.1.10-zh.png)](../assets/portfolio-risk-0.1.10-zh.png)
+
+[Open the English portfolio risk screenshot](../assets/portfolio-risk-0.1.10-en.png)
 
 ## 策略衰减提醒 / Performance alerts
 
-同一版本最近 15 笔已核对结算分三组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
+取同一策略版本、同一交易对最近 15 笔已核对的结算，按时间顺序每 5 笔一组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
 
-The latest 15 verified settlements of one version form three groups. Falling average net returns ending below zero trigger an alert without changing positions.
+For each strategy version and trading pair, the latest 15 verified settlements form three chronological groups of five. An alert appears when the mean net return per trade falls from one group to the next and the last mean is negative. Positions stay unchanged.
 
-[![STEDVOR 0.1.9 · Performance alerts](../assets/strategy-decay-019.png)](../assets/strategy-decay-019.png)
+[![STEDVOR 0.1.10 · 策略衰减提醒](../assets/strategy-decay-0.1.10-zh.png)](../assets/strategy-decay-0.1.10-zh.png)
+
+[Open the English performance alerts screenshot](../assets/strategy-decay-0.1.10-en.png)
 
 ## 降仓对照与后续复验 / Position sizing and forward checks
 

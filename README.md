@@ -6,7 +6,7 @@
 
 <p align="center"><strong>让每一个交易想法，都经过验证。</strong><br>Mac 上的金融数据分析与量化研究软件</p>
 
-<p align="center"><strong>STEDVOR 0.1.9</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full.html#packages">下载 Mac 版</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9">GitHub Releases</a></p>
+<p align="center"><strong>STEDVOR 0.1.10</strong> · Apple Silicon · macOS 26+ · <a href="https://stedvor.com/download-full.html#packages">下载 Mac 版</a> · <a href="https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10">GitHub Releases</a></p>
 
 <p align="center">
   <a href="README.en.md">English</a> ·
@@ -20,7 +20,7 @@
 
 **跌得越多，反弹也越强吗？** 比较 BTC、ETH 和 SOL 过去 5 小时的涨跌与随后 2 小时的表现。再选一个交易对跑回测，看看手续费和滑点对结果影响有多大。
 
-用免费功能就能完成第一次实验，无需绑定交易所。可以先看[图解教程](docs/quick-start.md#第一次因子实验)，或了解[免费与订阅的区别](docs/editions.md)和[安全与透明](https://stedvor.com/security.html)。
+选择「继续使用免费功能」，从「研究 → 因子实验室」打开「反转」。先看公式，再运行实验；选一个交易对做含手续费和滑点的回测，在报告里比较扣费前后的结果。全程无需绑定交易所。可以先看[图解教程](docs/quick-start.md#第一次因子实验)，或了解[免费与订阅的区别](docs/editions.md)和[安全与透明](https://stedvor.com/security.html)。
 
 [看 48 秒操作演示](https://stedvor.com/tour.html#demo) · [5 笔毛利为正，为什么扣费后没赚钱？](https://stedvor.com/tour.html#case-study)
 
@@ -55,7 +55,7 @@ A 股、美股和港股数据接入仍在规划中，当前版本不提供股票
 
 ## 快速开始
 
-1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) 的 Assets 中选择 `STEDVOR-0.1.9-macos-arm64.zip`。
+1. 确认 Mac 使用 Apple 芯片，系统为 macOS 26 或更高版本。推荐从[官网自动校验下载](https://stedvor.com/download-full.html#packages)，也可在 [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10) 的 Assets 中选择 `STEDVOR-0.1.10-macos-arm64.zip`。
 2. 核对文件，解压后将 STEDVOR 拖入「应用程序」。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。
 3. 打开应用，可选择「继续使用免费功能」。要使用账号权益，在桌面输入官网用户名，选择密码或「用浏览器登录」。在个人 Mac 上勾选「记住此设备」可保持登录。
 
@@ -71,7 +71,7 @@ A 股、美股和港股数据接入仍在规划中，当前版本不提供股票
 
 ## 功能与截图
 
-> STEDVOR 0.1.9 · 以下界面使用离线模拟数据，含订阅功能。图中余额、持仓和盈亏均为示例。
+> 组合风险和策略衰减来自 0.1.10，其余截图来自 0.1.9。以下为离线示例，含订阅功能。图中余额、持仓和盈亏均为示例。
 
 ### 工作台 · 这笔余额来自哪里？
 
@@ -136,16 +136,16 @@ A 股、美股和港股数据接入仍在规划中，当前版本不提供股票
 
 在同一 Testnet 环境合并三家交易所的 U 本位永续敞口，分别查看多仓和空仓。
 
-[![STEDVOR 0.1.9 · 组合风险](assets/portfolio-risk-019.png)](assets/portfolio-risk-019.png)
+[![STEDVOR 0.1.10 · 组合风险](assets/portfolio-risk-0.1.10-zh.png)](assets/portfolio-risk-0.1.10-zh.png)
 
 </details>
 
 <details>
 <summary>策略衰减提醒</summary>
 
-同一版本最近 15 笔已核对结算分三组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
+取同一策略版本、同一交易对最近 15 笔已核对的结算，按时间顺序每 5 笔一组。三组平均净收益率依次下降且最后一组为负时提醒，不自动调仓。
 
-[![STEDVOR 0.1.9 · 策略衰减提醒](assets/strategy-decay-019.png)](assets/strategy-decay-019.png)
+[![STEDVOR 0.1.10 · 策略衰减提醒](assets/strategy-decay-0.1.10-zh.png)](assets/strategy-decay-0.1.10-zh.png)
 
 </details>
 
@@ -195,7 +195,7 @@ A 股、美股和港股数据接入仍在规划中，当前版本不提供股票
 
 ## 平台与下载
 
-[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.9) · [安装与登录](docs/quick-start.md) · [校验值](docs/downloads.md)
+[官网下载](https://stedvor.com/download-full.html#packages) · [GitHub 发行页](https://github.com/qaqdjh/STEDVOR/releases/tag/v0.1.10) · [安装与登录](docs/quick-start.md) · [校验值](docs/downloads.md)
 
 请选择 Assets 下带有 macos-arm64 的应用安装包。Code → Download ZIP 和 Source code 只包含本仓库的介绍资料。
 
