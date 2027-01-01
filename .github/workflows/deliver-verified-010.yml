@@ -1,0 +1,113 @@
+name: Publish verified STEDVOR 0.1.10
+on:
+  push:
+    branches: [codex/deliver-0.1.10-7c6d77167b]
+permissions:
+  contents: write
+concurrency: stedvor-release-v0.1.10
+jobs:
+  publish:
+    if: github.repository == 'qaqdjh/STEDVOR' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify original package, update guides and publish
+        env:
+          GH_REPO: qaqdjh/STEDVOR
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_MAIN: 78db57437a901d17d7ee5474f29972a6d6f11d6d
+          DOCS: def4a4e0630b6e974650c62932cb86ddf21c794c
+          DIGEST: 7c6d77167b40669594af289715fcd8872a7ca379bc2f5178b30cd5b9ec372a82
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="repos/$GH_REPO"
+          zip="STEDVOR-0.1.10-macos-arm64.zip"
+          ver="v0.1.10"
+          origin="https://stedvor.com/releases/$ver"
+          # Check the identities again in the same session that will publish.
+          test "$(gh api "$root/git/ref/heads/main" --jq .object.sha)" = "$EXPECTED_MAIN"
+          test "$(gh api "$root/releases/latest" --jq .id)" = 499434377
+          gh api "$root/releases/499434377" > old-release.json
+          jq -e '.tag_name=="v0.1.9" and .draft==false and .prerelease==false and any(.assets[];.name=="STEDVOR-0.1.9-macos-arm64.zip" and .digest=="sha256:2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09")' old-release.json
+          jq -jr .body old-release.json > old-body.md
+          echo '9e845f03b8dd710585f06747b1658cdfccd070af92519fd9ff50edc991521ff6  old-body.md' | sha256sum -c -
+          gh api "$root/releases?per_page=100" | jq -e 'all(.[];.tag_name!="v0.1.10")'
+          test -z "$(gh api "$root/git/matching-refs/tags/v0.1.10" --jq '.[]|select(.ref=="refs/tags/v0.1.10")|.ref')"
+          gh api -H 'Accept: application/vnd.github.raw+json' "$root/contents/docs/downloads.md?ref=$DOCS" > guide.md
+          grep -F -- "$DIGEST" guide.md >/dev/null
+          for f in "$zip.part1" "$zip.part2" SHA256SUMS.txt THIRD-PARTY-NOTICES.txt; do
+            curl --proto '=https' --fail --silent --show-error --retry 2 --connect-timeout 12 --max-time 120 "$origin/$f?revision=$DIGEST" -o "$f"
+          done
+          cat > envelope.sha <<'HASHES'
+          8d31037b2d23fa60ad6449ed188241803fbb619666d2eeb0823d52822ff4faa2  STEDVOR-0.1.10-macos-arm64.zip.part1
+          26b045f3a112c6effb944d08f76980c4d4097163e70506a439b1b1179add988c  STEDVOR-0.1.10-macos-arm64.zip.part2
+          075dd22126cf1b6b3b7c216bb0b0a260ac60d1e6c7f1b449809a05bdf025bc53  SHA256SUMS.txt
+          0f2087b3fe65c5aa1b95c1a337c56be384ed8d64018c17e3a70f773e0a204c4b  THIRD-PARTY-NOTICES.txt
+          HASHES
+          sha256sum -c envelope.sha
+          cat "$zip.part1" "$zip.part2" > "$zip"
+          sha256sum -c SHA256SUMS.txt
+          test "$(stat -c %s "$zip")" = 30904524
+          test "$(stat -c %s THIRD-PARTY-NOTICES.txt)" = 878243
+          cat > release.md <<'CURRENT_NOTES'
+          **macOS 26+ · Apple Silicon (arm64) · 0.1.10**
+          
+          第一次使用可以选择「继续使用免费功能」，打开「研究 → 因子实验室」，查看反转公式，选一个交易对做含手续费和滑点的回测，比较扣费前后的结果。无需绑定交易所。保存策略草稿需要有效权益，启动策略需另行确认。[跟做第一次因子实验](https://github.com/qaqdjh/STEDVOR/blob/v0.1.10/docs/quick-start.md#第一次因子实验) · [看手续费示例](https://stedvor.com/tour.html#case-study)
+          
+          0.1.10 修复了连续切换回测报告、访客换语言后重复登录提示和研究档案取消导出时的报错。风控页和开仓模拟采用所选语言；系统状态和更新入口显示一致的服务版本。
+          
+          Choose **Continue with free features**, open **Research → Factor Lab**, and inspect the Reversion formula. Backtest a market with fees and slippage and compare the results before and after costs. No exchange keys are required. Saving a strategy draft requires an active entitlement. Starting it is a separate action. [Try your first experiment](https://github.com/qaqdjh/STEDVOR/blob/v0.1.10/docs/quick-start.md#first-factor-experiment) · [See the fee example](https://stedvor.com/tour-en.html#case-study)
+          
+          This release fixes switching between backtest reports, guest language changes and cancelling an archive export. Risk and entry-simulation controls follow your selected language. The update checker and system status now display the same service version.
+          
+          下载下方 Assets 中的 `STEDVOR-0.1.10-macos-arm64.zip`。升级前停止策略和扫描器，备份数据并保留旧应用。使用 STEDVOR 本地签名，未经 Apple Developer ID 签名和公证。[安装与回退](https://stedvor.com/download-full.html#installation) · [当前交易范围](https://stedvor.com/security.html#q4)
+          
+          Download `STEDVOR-0.1.10-macos-arm64.zip` from Assets. Stop active strategies and scanners before upgrading, back up your data, and keep the old app. This locally signed build has no Apple Developer ID signature or notarization. [Installation and rollback](https://stedvor.com/download-full-en.html#installation) · [Trading scope](https://stedvor.com/security-en.html#q4)
+          
+          SHA-256: `7c6d77167b40669594af289715fcd8872a7ca379bc2f5178b30cd5b9ec372a82` · 30,904,524 bytes · Build `20270101093115303`
+          CURRENT_NOTES
+          cat > previous.md <<'OLD_NOTES'
+          **macOS 26+ · Apple Silicon (arm64) · 2e61dbaf83**
+          
+          在下方 Assets 下载 STEDVOR-0.1.9-macos-arm64.zip。因子实验室新增公式说明和成本核对，符合条件的结果可预览策略草稿。保存后需另行启动。工作台显示余额来源和更新时间，未配置 AI 时可直接前往设置。
+          
+          本次修订更新跨钱包余额和因子研究的完整依据，修复实时行情连接和断网恢复。设备列表可区分重名设备，远程退出后会清除旧列表。
+          
+          升级前停止策略和独立扫描器，分别备份数据和旧应用。[升级与回退步骤](https://stedvor.com/download-full.html#basic-migration)。请核对 SHA-256。本版使用本地签名，未经 Apple Developer ID 签名和公证。请先阅读[首次打开说明](https://stedvor.com/download-full.html#installation)。研究及回测结果不保证未来收益。
+          
+          Download STEDVOR-0.1.9-macos-arm64.zip under Assets. Factor Lab explains formulas and costs, and lets you preview eligible strategy drafts. Starting a strategy requires a separate action. The dashboard shows balance sources and timestamps. AI setup is easier to find.
+          
+          This revision improves balances across wallets and the full factor research rationale. It fixes streaming market data, reconnection, duplicate device names and stale device lists after remote sign-out.
+          
+          Before upgrading, stop strategies and standalone scanners and keep separate copies of your data and old app. [Upgrade and rollback steps](https://stedvor.com/download-full-en.html#basic-migration). Check the SHA-256 below. This build is locally signed and has no Apple Developer ID signature or notarization. Read the [first launch instructions](https://stedvor.com/download-full-en.html#installation). Backtests do not guarantee future returns.
+          
+          0.1.9 版本目录与本页 Assets 提供同一份修订包。GitHub 的 `v0.1.9` 标签保留首发时的资料，里面的校验值适用于首发文件。[首发标签快照](https://github.com/qaqdjh/STEDVOR/blob/5c25e27c147b170b179cb84f27ddd866d37bd6fa/docs/downloads.md)
+          
+          The archived 0.1.9 directory and this release provide the same revised installer. The `v0.1.9` tag preserves the initial documentation and its original checksum. [Initial tagged snapshot](https://github.com/qaqdjh/STEDVOR/blob/5c25e27c147b170b179cb84f27ddd866d37bd6fa/docs/downloads.md)
+          
+          | 0.1.9 安装包 / Installer | SHA-256 |
+          | --- | --- |
+          | 当前官网下载及 GitHub Assets / Current website download and GitHub Assets | `2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09` |
+          | 首发标签快照 / Initial tagged snapshot | `3927b2f8d6f76bb6d00830d2cd5e0a637b8fa0e3fa23fe8141e44516ef5cc747` |
+          
+          [官网校验文件 / Website checksums](https://stedvor.com/releases/v0.1.9/SHA256SUMS.txt?revision=2e61dbaf834c8da9e4a9cee8b8dae3433581f8a7dcd2a7955fdbd3619dd14b09) · [GitHub 校验文件 / GitHub checksums](https://github.com/qaqdjh/STEDVOR/releases/download/v0.1.9/SHA256SUMS.txt)
+          OLD_NOTES
+          # Upload and verify privately before making the new release visible.
+          gh release create "$ver" "$zip" SHA256SUMS.txt THIRD-PARTY-NOTICES.txt --target "$DOCS" --draft --title "STEDVOR 0.1.10 · macOS 26+ · Apple Silicon" --notes-file release.md
+          rid=$(gh api "$root/releases?per_page=100" --jq '.[] | select(.tag_name=="v0.1.10" and .draft==true) | .id')
+          test "$rid" -gt 0
+          gh api "$root/releases/$rid" > draft.json
+          jq -e --arg zip "$zip" --arg digest "sha256:$DIGEST" '(.assets|length)==3 and .draft==true and .tag_name=="v0.1.10" and any(.assets[];.name==$zip and .digest==$digest and .size==30904524) and any(.assets[];.name=="SHA256SUMS.txt" and .digest=="sha256:075dd22126cf1b6b3b7c216bb0b0a260ac60d1e6c7f1b449809a05bdf025bc53") and any(.assets[];.name=="THIRD-PARTY-NOTICES.txt" and .digest=="sha256:0f2087b3fe65c5aa1b95c1a337c56be384ed8d64018c17e3a70f773e0a204c4b")' draft.json
+          jq -jr .body draft.json > draft-body.md
+          cmp release.md draft-body.md
+          test "$(gh api "$root/git/ref/heads/main" --jq .object.sha)" = "$EXPECTED_MAIN"
+          gh api --method PATCH "$root/git/refs/heads/main" -f sha="$DOCS" -F force=false --silent
+          gh api --method PATCH "$root/releases/499434377" -F body=@previous.md --silent
+          gh api --method PATCH "$root/releases/$rid" -F draft=false -f make_latest=true --silent
+          test "$(gh api "$root/releases/latest" --jq .id)" = "$rid"
+          test "$(gh api "$root/git/ref/tags/$ver" --jq .object.sha)" = "$DOCS"
+          test "$(gh api "$root/git/ref/heads/main" --jq .object.sha)" = "$DOCS"
+          gh api "$root/releases/499434377" | jq -jr .body > historical.md
+          cmp historical.md previous.md
+          gh api "$root/releases/$rid" --jq '{id,tag_name,html_url,assets:[.assets[]|{name,size,digest}]}'
