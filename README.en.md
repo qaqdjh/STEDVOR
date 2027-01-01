@@ -22,6 +22,8 @@
 
 Choose **Continue with free features** and open **Research → Factor Lab → Reversion**. Read the formula, run the experiment, then backtest one market with fees and slippage. Compare the results before and after costs. No exchange account is required. Follow the [illustrated walkthrough](docs/quick-start.md#first-factor-experiment), [compare access](docs/editions.md#english) or read about [security and transparency](https://stedvor.com/security-en.html).
 
+**Is the strategy losing its edge?** Split 15 settled trades into three groups. The average net return drops from +4% to +2% to −2%. [Work through the example and download its 15 rows](docs/strategy-decay.md#english).
+
 [Watch the 48-second walkthrough](https://stedvor.com/tour-en.html#demo) · [Why did five trades with a gross profit have no net gain?](https://stedvor.com/tour-en.html#case-study)
 
 Two runs on the same synthetic prices returned −7.72% with no commission and −11.92% at 0.05% per side. The video shows the report, draft creation and Scan only setup. Chinese UI with English captions. No orders were placed.
